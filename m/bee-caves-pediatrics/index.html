@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bee Caves Pediatrics – homepage concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#1f4d6b;--brand-ink:#fff;--ink:#16293a;--paper:#ffffff;--soft:#eef4f8;--line:#d3e0e9;
+--accent:#e3a72f;--head:'Public Sans',Georgia,serif;--body:'Public Sans',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body)}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+::selection{background:var(--brand);color:var(--brand-ink)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px}
+h1,h2{text-wrap:balance}
+p,li{text-wrap:pretty}
+.concept{background:var(--ink);color:var(--paper);font-size:13px;padding:8px 20px;text-align:center}
+.concept a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+.mark{font-family:var(--head);font-weight:800;font-size:20px;line-height:1.15;text-decoration:none;max-width:60%}
+.mark img{display:block;height:44px;width:auto;max-width:100%}
+.addr{margin:0;font-size:16px}
+.addr a{text-decoration-color:var(--accent);text-underline-offset:4px;text-decoration-thickness:2px}
+.side{margin:0}
+.side.small img{width:160px;height:160px;aspect-ratio:1;border-radius:50%}
+.flag{margin:0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--soft);font-weight:600;max-width:36em}
+.in-hero{background:var(--soft);padding:28px;border-radius:4px}
+.in-hero h2{font-size:24px;margin-bottom:12px}
+.in-hero table{max-width:none}
+.side img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.top .call{font-weight:600;text-decoration:none;white-space:nowrap;border-bottom:2px solid var(--brand)}
+.hero{padding:28px 0 36px;display:grid;gap:28px}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(34px,7vw,64px);line-height:1.04;letter-spacing:-.02em;margin:0;max-width:16ch}
+.lede{font-size:19px;max-width:36em;margin:0}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;margin:0}
+.status[hidden]{display:none}
+.status::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot,#9aa);box-shadow:0 0 0 4px color-mix(in srgb,var(--dot,#9aa) 22%,transparent)}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--brand);color:var(--brand-ink);border:2px solid var(--brand)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{filter:brightness(.95)}
+.btn.ghost:hover{border-color:var(--brand);filter:none}
+.top .call:hover{border-bottom-color:var(--accent)}
+.photo{margin:0}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.photo{margin:0 -20px} .photo img{border-radius:0}
+.band{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--head);font-weight:800;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 24px}
+h3{font-size:17px;margin:0 0 8px;color:var(--brand);padding-left:12px;border-left:4px solid var(--accent)}
+.svc-grid{display:grid;gap:0}
+.svc{padding:22px 0;border-top:1px solid var(--line)}.svc:first-child{border-top:0;padding-top:0}
+.svc ul{margin:0;padding:0;list-style:none}
+.svc li{padding:9px 0;border-bottom:1px solid var(--line)}
+.prose{max-width:62ch}
+.prose p{margin:0 0 1em}
+.visit{display:grid;gap:40px;padding:56px 0;border-top:1px solid var(--line)}
+.visit address{font-style:normal;font-size:19px}
+table{border-collapse:collapse;width:100%;max-width:420px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 0;border-bottom:1px solid var(--line);font-weight:400}
+td{text-align:right}
+th{padding-right:24px}
+tr.today th,tr.today td{font-weight:700}
+tr.today th{box-shadow:inset 4px 0 0 var(--accent);padding-left:12px}
+.note{font-size:15px;opacity:.8}
+footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
+.dock{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border-top:1px solid var(--line)}
+.dock a{background:var(--paper);text-align:center;padding:16px 8px;font-weight:600;text-decoration:none}
+.dock a:first-child{background:var(--brand);color:var(--brand-ink)}
+.dock a:focus-visible{outline-offset:-5px;outline-color:currentColor}
+@media (max-width:859px){.hero .photo{order:-1;margin-top:-28px}}
+.band.tint{box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax)}
+@media (min-width:860px){
+ .hero{grid-template-columns:1.05fr 1fr;align-items:center;padding:48px 0 64px}
+ .svc{display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr;gap:32px;padding:30px 0}.svc ul{columns:2;column-gap:40px}.svc li{break-inside:avoid}
+ .about:not(.with-photo){display:grid;grid-template-columns:1fr 1.7fr;gap:64px;align-items:start}
+ .about:not(.with-photo) h2{position:sticky;top:24px}
+ .band.tint,.visit.tint{box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax)}
+ .visit{grid-template-columns:1fr 1fr}
+ .band,.visit{padding:72px 0}
+ .photo{margin:0} .photo img{aspect-ratio:4/5;border-radius:4px}
+ .about.with-photo{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center}
+ .about.with-photo:has(.small){grid-template-columns:auto 1fr;justify-content:start}
+ .about.with-photo:has(.small) .side{order:-1}
+ .hero h1{font-size:clamp(48px,6vw,80px)}
+ .dock{display:none} footer{padding-bottom:32px}
+}
+
+@media (prefers-reduced-motion:no-preference){.hero>*{animation:in .5s ease-out both}.hero>*:nth-child(2){animation-delay:.08s}@keyframes in{from{opacity:0;transform:translateY(8px)}}.btn,.top .call,a{transition:filter .15s,border-color .15s,text-decoration-color .15s}}
+</style>
+</head>
+<body>
+<div class="concept">Homepage concept made for Bee Caves Pediatrics by Rızgar Ozan. Not the official site. <a href="https://www.beecavespediatrics.com/">Their current site</a></div>
+<div class="wrap">
+<header class="top"><a class="mark" href="#">Bee Caves Pediatrics</a><a class="call" href="tel:+15123287666">(512) 328-7666</a></header>
+<main>
+<section class="hero">
+ <div style="display:grid;gap:20px">
+  <h1>Bee Healthy, Bee Happy.</h1>
+  <p class="lede">At Bee Caves Pediatrics, you&#x27;ll find the most comprehensive level of care for your kiddo, along with a supportive partner to help you navigate the journey of parenthood.</p>
+  
+  <p class="status" id="status" hidden></p>
+  <div class="actions"><a class="btn" href="tel:+15123287666">Call (512) 328-7666</a></div>
+  <p class="addr"><a href="https://www.google.com/maps/search/?api=1&query=1301+S+Capital+of+Texas+Hwy,+Building+A,+Suite+230,+Austin,+TX+78746">1301 S Capital of Texas Hwy, Building A, Suite 230, Austin, TX 78746</a></p>
+ </div>
+ <div class="hours in-hero"><h2>Hours</h2><table><tr data-day="0"><th scope="row">Monday</th><td>8:00am–5:00pm</td></tr>
+<tr data-day="1"><th scope="row">Tuesday</th><td>8:00am–5:00pm</td></tr>
+<tr data-day="2"><th scope="row">Wednesday</th><td>8:00am–5:00pm</td></tr>
+<tr data-day="3"><th scope="row">Thursday</th><td>8:00am–5:00pm</td></tr>
+<tr data-day="4"><th scope="row">Friday</th><td>8:00am–5:00pm</td></tr>
+<tr data-day="5"><th scope="row">Saturday</th><td>Closed</td></tr>
+<tr data-day="6"><th scope="row">Sunday</th><td>Closed</td></tr></table><p class="note">Weekdays 8:00 AM to 5:00 PM or until the last patient is seen. The Austin office is open Saturday from 9:00 AM until the last patient is seen (usually around 12:00 pm). Closed Sundays and major holidays. If your child has an emergency, call 911.</p></div>
+</section>
+<section class="band tint" id="services"><h2>What we offer</h2><div class="svc-grid"><div class="svc"><h3>Care for your child</h3><ul><li>Routine pediatric care</li><li>Vision/hearing screening</li><li>Laboratory facilities on premises</li><li>Medical ear piercing with the Blomdahl ear piercing system</li></ul></div><div class="svc"><h3>When you have a question</h3><ul><li>In-house nurse telephone triage during weekday office hours</li><li>Saturday appointments for urgent care at our Austin office</li><li>After hours nurse line: 512-548-0268</li></ul></div><div class="svc"><h3>For expecting parents</h3><ul><li>Complimentary prenatal consultations</li></ul></div><div class="svc"><h3>At the office</h3><ul><li>Ample parking</li><li>Free wireless internet in waiting rooms</li></ul></div></div></section>
+<section class="band about" id="about"><div class="prose"><h2>Unhurried visits, since 1978</h2><p>Our office visits are unhurried in order to cultivate an authentic relationship with you and your kiddo, also ensuring we&#x27;re able to get to the heart of your concerns.</p><p>Dr. David Ruiz and Dr. Jerry Hudson founded the practice in 1978. Today Dr. Elena Ruiz and Dr. Lydia Norton have taken over the reins of the founding physicians, with Dr. Eugenia Garcia, Dr. Mark Grier and Shannon Campbell, PA-C on the team.</p><p>We also have a second office in Lakeway at 2501 RR 620 South Suite 220, Lakeway, TX 78734.</p></div></section>
+
+<section class="visit" id="visit">
+ <div><h2>Visit</h2><address>1301 S Capital of Texas Hwy, Building A, Suite 230, Austin, TX 78746</address><p><a href="tel:+15123287666">(512) 328-7666</a></p><p><a href="mailto:Frontdesk@beecavespediatrics.com">Frontdesk@beecavespediatrics.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=1301+S+Capital+of+Texas+Hwy,+Building+A,+Suite+230,+Austin,+TX+78746">Open in Google Maps</a></p></div>
+ 
+</section>
+</main>
+</div>
+<footer><div class="wrap">Bee Caves Pediatrics, 1301 S Capital of Texas Hwy, Building A, Suite 230, Austin, TX 78746<br>Concept by Rızgar Ozan, rizgarozan.github.io. Text comes from the current Bee Caves Pediatrics website.</div></footer>
+<nav class="dock" aria-label="Quick actions"><a href="tel:+15123287666">Call</a><a href="https://www.google.com/maps/search/?api=1&query=1301+S+Capital+of+Texas+Hwy,+Building+A,+Suite+230,+Austin,+TX+78746">Directions</a></nav>
+<script>
+(function(){
+ var H={"0": [["8:00am", "5:00pm"]], "1": [["8:00am", "5:00pm"]], "2": [["8:00am", "5:00pm"]], "3": [["8:00am", "5:00pm"]], "4": [["8:00am", "5:00pm"]]}, tz="America/Chicago";
+ var el=document.getElementById('status'); if(!el) return;
+ var p=new Intl.DateTimeFormat('en-US',{timeZone:tz,weekday:'long',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+ var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+ var day=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"].indexOf(g('weekday'));
+ var now=(+g('hour')%24)*60+(+g('minute'));
+ var row=document.querySelector('tr[data-day="'+day+'"]'); if(row) row.className='today';
+ var toMin=function(s){var m=s.match(/(\d+)(?::(\d+))?\s*(am|pm)?/i);var h=+m[1]%12;if(/pm/i.test(m[3]||''))h+=12;if(!m[3]&&+m[1]>=12)h=+m[1];return h*60+(+(m[2]||0))};
+ var spans=H[day]||[], msg='Closed today', open=false;
+ for(var i=0;i<spans.length;i++){var a=toMin(spans[i][0]),b=toMin(spans[i][1]);
+  if(now>=a&&now<b){msg='Open now, until '+spans[i][1];open=true;break}
+  if(now<a){msg='Closed now, opens at '+spans[i][0]+' today';break}
+  msg='Closed for today';}
+ el.textContent=msg; el.style.setProperty('--dot',open?'#2e9e5b':'#b9b9b9'); el.hidden=false;
+})();
+</script>
+</body>
+</html>

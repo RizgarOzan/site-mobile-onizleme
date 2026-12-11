@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--brand:#1c2b3f;--brand-ink:#fff;--ink:#161d27;--paper:#ffffff;--soft:#eef1f5;--line:#d5dce5;
---accent:#b23a48;--head:'Gloock',Georgia,serif;--body:'Instrument Sans',system-ui,sans-serif}
+:root{--brand:#1e2f3d;--brand-ink:#fff;--ink:#171f26;--paper:#ffffff;--soft:#eff2f4;--line:#d5dce1;
+--accent:#b8893b;--head:'Gloock',Georgia,serif;--body:'Instrument Sans',system-ui,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body)}
@@ -39,6 +39,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:16p
 h1{font-family:var(--head);font-weight:800;font-size:clamp(34px,7vw,64px);line-height:1.04;letter-spacing:-.02em;margin:0;max-width:16ch}
 .lede{font-size:19px;max-width:36em;margin:0}
 .status{display:flex;align-items:center;gap:10px;font-weight:600;margin:0}
+.status[hidden]{display:none}
 .status::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot,#9aa);box-shadow:0 0 0 4px color-mix(in srgb,var(--dot,#9aa) 22%,transparent)}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--brand);color:var(--brand-ink);border:2px solid var(--brand)}
@@ -52,7 +53,8 @@ h1{font-family:var(--head);font-weight:800;font-size:clamp(34px,7vw,64px);line-h
 .band{padding:56px 0;border-top:1px solid var(--line)}
 h2{font-family:var(--head);font-weight:800;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 24px}
 h3{font-size:17px;margin:0 0 8px;color:var(--brand);padding-left:12px;border-left:4px solid var(--accent)}
-.svc-grid{display:grid;gap:28px 48px}
+.svc-grid{display:grid;gap:0}
+.svc{padding:22px 0;border-top:1px solid var(--line)}.svc:first-child{border-top:0;padding-top:0}
 .svc ul{margin:0;padding:0;list-style:none}
 .svc li{padding:9px 0;border-bottom:1px solid var(--line)}
 .prose{max-width:62ch}
@@ -71,9 +73,14 @@ footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
 .dock a{background:var(--paper);text-align:center;padding:16px 8px;font-weight:600;text-decoration:none}
 .dock a:first-child{background:var(--brand);color:var(--brand-ink)}
 .dock a:focus-visible{outline-offset:-5px;outline-color:currentColor}
+@media (max-width:859px){.hero .photo{order:-1;margin-top:-28px}}
+.band.tint{box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax)}
 @media (min-width:860px){
  .hero{grid-template-columns:1.05fr 1fr;align-items:center;padding:48px 0 64px}
- .svc-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+ .svc{display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr;gap:32px;padding:30px 0}.svc ul{columns:2;column-gap:40px}.svc li{break-inside:avoid}
+ .about:not(.with-photo){display:grid;grid-template-columns:1fr 1.7fr;gap:64px;align-items:start}
+ .about:not(.with-photo) h2{position:sticky;top:24px}
+ .band.tint,.visit.tint{box-shadow:0 0 0 100vmax var(--soft);clip-path:inset(0 -100vmax)}
  .visit{grid-template-columns:1fr 1fr}
  .band,.visit{padding:72px 0}
  .photo{margin:0} .photo img{aspect-ratio:4/5;border-radius:4px}
@@ -83,6 +90,7 @@ footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
  .hero h1{font-size:clamp(48px,6vw,80px)}
  .dock{display:none} footer{padding-bottom:32px}
 }
+
 @media (prefers-reduced-motion:no-preference){.hero>*{animation:in .5s ease-out both}.hero>*:nth-child(2){animation-delay:.08s}@keyframes in{from{opacity:0;transform:translateY(8px)}}.btn,.top .call,a{transition:filter .15s,border-color .15s,text-decoration-color .15s}}
 </style>
 </head>
@@ -93,8 +101,8 @@ footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
 <main>
 <section class="hero">
  <div style="display:grid;gap:20px">
-  <h1>Clean fades in Grand Junction.</h1>
-  <p class="lede">Faded Lifestyle Barbershop has served Grand Junction since 2016. Clean fades, precision cuts and beard grooming in a welcoming atmosphere. Walk-ins are welcome.</p>
+  <h1>Clean fades and precision cuts.</h1>
+  <p class="lede">Faded Lifestyle Barbershop has proudly served Grand Junction since 2016. Walk-ins are welcome.</p>
   
   <p class="status" id="status" hidden></p>
   <div class="actions"><a class="btn" href="tel:+19709854777">Call 970-985-4777</a></div>
@@ -106,10 +114,11 @@ footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
 <tr data-day="3"><th scope="row">Thursday</th><td>9:00am–6:00pm</td></tr>
 <tr data-day="4"><th scope="row">Friday</th><td>9:00am–6:00pm</td></tr>
 <tr data-day="5"><th scope="row">Saturday</th><td>9:00am–3:00pm</td></tr>
-<tr data-day="6"><th scope="row">Sunday</th><td>Closed</td></tr></table><p class="note">Closed Sunday. Walk-ins are welcome.</p></div>
+<tr data-day="6"><th scope="row">Sunday</th><td>Closed</td></tr></table><p class="note">Closed Sunday.</p></div>
 </section>
-<section class="band" id="services"><h2>What we do</h2><div class="svc-grid"><div class="svc"><h3>Cuts</h3><ul><li>Clean fades</li><li>Precision cuts</li></ul></div><div class="svc"><h3>Beards</h3><ul><li>Beard grooming</li></ul></div><div class="svc"><h3>No appointment?</h3><ul><li>Walk-ins are welcome</li></ul></div></div></section>
-<section class="band about" id="about"><div class="prose"><h2>More than a haircut</h2><p>Voted 2026 Best of the West, 1st Place Barbershop. Faded Lifestyle Barbershop has proudly served Grand Junction since 2016.</p><p>Thank you to our clients and community for your continued support. You&#x27;re part of what makes Faded Lifestyle more than a haircut.</p></div></section>
+<section class="band tint" id="services"><h2>What we do</h2><div class="svc-grid"><div class="svc"><h3>Cuts</h3><ul><li>Clean fades</li><li>Precision cuts</li></ul></div><div class="svc"><h3>Beard</h3><ul><li>Beard grooming</li></ul></div><div class="svc"><h3>Walk-ins</h3><ul><li>Walk-ins are welcome</li></ul></div></div></section>
+<section class="band about" id="about"><div class="prose"><h2>More than a haircut</h2><p>We specialize in clean fades, precision cuts, and beard grooming in a welcoming atmosphere.</p><p>Voted 2026 Best of the West, 1st Place Barbershop. Thank you to our clients and community for your continued support.</p></div></section>
+
 <section class="visit" id="visit">
  <div><h2>Visit</h2><address>510 28 3/4 Rd, Grand Junction, CO 81501</address><p><a href="tel:+19709854777">970-985-4777</a></p><p><a href="mailto:fadedlifestylebarbershop@gmail.com">fadedlifestylebarbershop@gmail.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=510+28+3/4+Rd,+Grand+Junction,+CO+81501">Open in Google Maps</a></p></div>
  
@@ -127,7 +136,7 @@ footer{background:var(--soft);padding:32px 0 96px;font-size:14px}
  var day=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"].indexOf(g('weekday'));
  var now=(+g('hour')%24)*60+(+g('minute'));
  var row=document.querySelector('tr[data-day="'+day+'"]'); if(row) row.className='today';
- var toMin=function(s){var m=s.match(/(\d+):(\d+)\s*(am|pm)?/i);var h=+m[1]%12;if(/pm/i.test(m[3]||''))h+=12;if(!m[3]&&+m[1]>=12)h=+m[1];return h*60+(+m[2])};
+ var toMin=function(s){var m=s.match(/(\d+)(?::(\d+))?\s*(am|pm)?/i);var h=+m[1]%12;if(/pm/i.test(m[3]||''))h+=12;if(!m[3]&&+m[1]>=12)h=+m[1];return h*60+(+(m[2]||0))};
  var spans=H[day]||[], msg='Closed today', open=false;
  for(var i=0;i<spans.length;i++){var a=toMin(spans[i][0]),b=toMin(spans[i][1]);
   if(now>=a&&now<b){msg='Open now, until '+spans[i][1];open=true;break}
