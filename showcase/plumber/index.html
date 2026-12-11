@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halvorsen Pipe &amp; Heat | Plumbing and heating, 24-hour emergency</title>
+<meta name="description" content="Halvorsen Pipe &amp; Heat: licensed plumbers for leaks, blocked drains, water heaters and boilers. Flat call-out price, 24-hour emergency line.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F2B33">
+<style>
+@font-face{font-family:"Big Shoulders";src:url(fonts/BigShoulders-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Big Shoulders";src:url(fonts/BigShoulders-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url(fonts/IBMPlexMono-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Plex Mono";src:url(fonts/IBMPlexMono-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
+:root{
+  --paper:#F2ECDD; --paper-2:#E7DFCB; --paper-3:#DCD2B8;
+  --ink:#0F2B33; --ink-2:#34535B; --ink-3:#4B666D;
+  --copper:#A3451A; --copper-lt:#D77A3F; --brass:#E0AE4A;
+  --hot:#B3261E; --cold:#1D5E8A;
+  --f-display:"Big Shoulders","Arial Narrow",sans-serif;
+  --f-body:"Plex Mono",ui-monospace,Menlo,monospace;
+  /* scale 1.25 */
+  --s-1:.8rem; --s0:.95rem; --s1:1.19rem; --s2:1.48rem; --s3:1.85rem; --s4:2.32rem; --s5:2.9rem;
+  --gut:clamp(20px,5vw,72px); --rail:26px; --pad:calc(var(--rail) + var(--gut) + 2px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 var(--s0)/1.65 var(--f-body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:12px 16px;z-index:99}
+.skip:focus{left:8px}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;margin:0}
+.eyebrow{font-size:var(--s-1);letter-spacing:.14em;text-transform:uppercase;color:var(--copper);font-weight:700;margin:0 0 14px}
+
+/* top strip */
+.strip{background:var(--ink);color:var(--paper);font-size:var(--s-1);letter-spacing:.06em}
+.strip div{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:10px var(--gut);flex-wrap:wrap}
+.strip b{color:var(--brass)}
+.strip a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none;color:var(--brass)}
+.strip a:hover{text-decoration:underline}
+.live{display:inline-block;width:9px;height:9px;border-radius:50%;background:#59C27B;margin-right:8px;box-shadow:0 0 0 0 rgba(89,194,123,.6);animation:ping 2.4s var(--ease) infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(89,194,123,0)}100%{box-shadow:0 0 0 0 rgba(89,194,123,0)}}
+
+/* header */
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--gut);border-bottom:1.5px solid var(--ink)}
+.brand{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:1.7rem;line-height:.85;text-decoration:none;letter-spacing:.01em}
+.brand small{display:block;font:400 .68rem/1.2 var(--f-body);letter-spacing:.18em;margin-top:5px;color:var(--ink-2)}
+nav.main{display:none}
+nav.main a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:var(--s-1);letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+nav.main a:hover{color:var(--copper)}
+.tel{white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;background:var(--copper);color:#fff;font-weight:700;text-decoration:none;letter-spacing:.04em;border:1.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.tel:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+@media(min-width:900px){nav.main{display:flex}}
+
+/* the supply line: copper rail down the left of main */
+main{position:relative;padding-left:var(--pad)}
+main::before{content:"";position:absolute;left:calc(var(--gut) - 6px);top:0;bottom:0;width:10px;background:
+  linear-gradient(90deg,var(--copper) 0 30%,var(--copper-lt) 30% 45%,var(--copper) 45% 100%);border-left:1.5px solid var(--ink);border-right:1.5px solid var(--ink)}
+section{position:relative;padding:72px var(--gut) 72px 0}
+section>.tee{position:absolute;left:calc(-1 * var(--pad) + var(--gut) - 14px);top:76px;width:26px;height:26px}
+section>.tee::after{content:"";position:absolute;left:100%;top:50%;width:14px;height:10px;margin-top:-5px;background:var(--copper);border:1.5px solid var(--ink);border-left:0}
+.tee i{display:block;width:26px;height:26px;border-radius:50%;background:var(--paper);border:3px solid var(--copper);outline:1.5px solid var(--ink)}
+h2{font-size:clamp(2.6rem,7vw,5rem);margin-bottom:12px;text-wrap:balance}
+.lede{max-width:56ch;color:var(--ink-2);font-size:var(--s0)}
+.num{font-feature-settings:"tnum" 1}
+
+/* hero */
+.hero{padding-top:48px;padding-bottom:64px}
+.hero .tee{top:52px}
+.hero-grid{display:grid;gap:40px}
+h1{font-size:clamp(3.4rem,14vw,7.6rem);line-height:.84;margin:0 0 24px}
+h1 span{display:block;color:var(--copper)}
+.hero p.lead{font-size:var(--s1);max-width:46ch;margin:0 0 28px;color:var(--ink)}
+.dispatch{display:block;border:1.5px solid var(--ink);background:var(--paper-2);padding:18px 20px;text-decoration:none;max-width:480px;position:relative;transition:background .2s var(--ease)}
+.dispatch:hover{background:var(--brass)}
+.dispatch .k{font-size:var(--s-1);letter-spacing:.14em;text-transform:uppercase;display:block;color:var(--ink-2);font-weight:700}
+.dispatch:hover .k{color:var(--ink)}
+.dispatch .n{font-family:var(--f-display);font-weight:700;font-size:clamp(2.6rem,11vw,4.4rem);line-height:1;display:block;margin-top:2px;letter-spacing:.01em}
+.dispatch::after{content:"CALL";position:absolute;right:0;top:0;background:var(--ink);color:var(--paper);font-size:.7rem;letter-spacing:.18em;padding:6px 10px;font-weight:700}
+.sub-link{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-weight:700;text-underline-offset:5px}
+.sub-link:hover{color:var(--copper)}
+.facts{display:flex;flex-wrap:wrap;gap:0;margin:36px 0 0;padding:0;list-style:none;border-top:1.5px solid var(--ink)}
+.facts li{flex:1 1 140px;padding:14px 14px 0 0;font-size:var(--s-1);line-height:1.4;color:var(--ink-2)}
+.facts b{display:block;font-family:var(--f-display);font-size:2.3rem;line-height:1;color:var(--ink);font-weight:700}
+.cut{margin:0}@media(min-width:900px){.cut{position:sticky;top:20px}}
+.cut svg{width:100%;height:auto;display:block;background:var(--paper-2);border:1.5px solid var(--ink)}
+.cut figcaption{margin-top:12px}
+.cut ol{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:var(--s-1);line-height:1.45}
+.cut li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.cut li b{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:.8rem}
+.flow{stroke-dasharray:3 14;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-34}}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.12fr .88fr;gap:56px;align-items:start}}
+
+/* schedule */
+.sched{width:100%;border-collapse:collapse;margin-top:32px;border-top:3px solid var(--ink)}
+.sched caption{position:absolute;left:-999px}
+.sched th{font-size:var(--s-1);letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:10px 10px 10px 0;border-bottom:1.5px solid var(--ink);color:var(--ink-2)}
+.sched td{padding:16px 10px 16px 0;border-bottom:1px solid rgba(15,43,51,.3);vertical-align:baseline}
+.sched td:first-child{font-family:var(--f-display);font-weight:700;font-size:1.6rem;color:var(--copper);width:3.2rem}
+.sched .job{font-weight:700}
+.sched .job small{display:block;font-weight:400;color:var(--ink-2);margin-top:2px}
+.sched .price{font-family:var(--f-display);font-weight:700;font-size:2rem;line-height:1;white-space:nowrap;text-align:right}
+.sched .price i{font:400 .7rem var(--f-body);letter-spacing:.1em;text-transform:uppercase;display:block;color:var(--ink-2);text-align:right}
+.sched tr:hover td{background:rgba(224,174,74,.22)}
+@media(max-width:699px){
+  .sched thead{position:absolute;left:-999px}
+  .sched,.sched tbody{display:block}
+  .sched tr{display:grid;grid-template-columns:2.6rem 1fr auto;column-gap:8px;border-bottom:1px solid rgba(15,43,51,.3);padding:14px 0}
+  .sched td{border:0;padding:0}
+  .sched td.when{grid-column:2;font-size:var(--s-1);color:var(--ink-2)}
+  .sched td.price{grid-column:3;grid-row:1/3}
+  .sched td:first-child{width:auto}
+}
+@media(min-width:700px){.sched .when{width:9rem;color:var(--ink-2)}.sched .price{width:8rem}}
+.fine{margin-top:24px;padding:16px 18px;border:1.5px dashed var(--ink);font-size:var(--s-1);line-height:1.6;max-width:70ch}
+.fine b{background:var(--brass);padding:0 4px}
+
+/* before we arrive */
+.bg-ink{background:var(--ink);color:var(--paper);margin-left:calc(-1 * var(--pad));padding-left:var(--pad)}
+.bg-ink::before{content:"";position:absolute;left:calc(var(--gut) - 6px);top:0;bottom:0;width:10px;background:var(--copper);border-left:1.5px solid var(--paper);border-right:1.5px solid var(--paper)}
+.bg-ink .eyebrow{color:var(--brass)}
+.bg-ink .lede{color:#C9D6D8}
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:3.2rem 1fr;gap:12px;padding:22px 0;border-top:1px solid rgba(242,236,221,.35)}
+.steps li::before{counter-increment:s;content:counter(s);font-family:var(--f-display);font-weight:700;font-size:4.4rem;line-height:.8;color:var(--brass)}
+.steps h3{font-size:2rem;margin-bottom:6px}
+.steps p{margin:0;color:#C9D6D8;max-width:52ch}
+@media(min-width:900px){.steps{grid-template-columns:1fr 1fr;column-gap:56px}}
+.bg-ink>.tee{left:calc(var(--gut) - 14px)}
+.bg-ink .tee i{background:var(--ink);border-color:var(--brass);outline-color:var(--paper)}
+.bg-ink .tee::after{background:var(--copper);border-color:var(--paper)}
+
+/* about */
+.split{display:grid;gap:40px}
+@media(min-width:900px){.split{grid-template-columns:1fr 1fr;gap:72px}}
+.spec{margin:0;display:grid;grid-template-columns:auto 1fr;border-top:1.5px solid var(--ink)}
+.spec dt,.spec dd{margin:0;padding:12px 0;border-bottom:1px solid rgba(15,43,51,.3)}
+.spec dt{font-size:var(--s-1);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);padding-right:24px}
+.spec dd{font-weight:700;text-align:right}
+.areas{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.areas li{border:1.5px solid var(--ink);padding:6px 12px;font-size:var(--s-1);font-weight:700;letter-spacing:.04em}
+.areas li:nth-child(3n+1){background:var(--paper-2)}
+
+/* form */
+form{display:grid;gap:16px;max-width:560px;margin-top:28px}
+label{font-size:var(--s-1);letter-spacing:.1em;text-transform:uppercase;font-weight:700;display:block;margin-bottom:6px}
+input,textarea,select{width:100%;min-height:48px;font:400 1rem var(--f-body);color:var(--ink);background:#FBF8EF;border:1.5px solid var(--ink);padding:10px 12px;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+button.go{min-height:52px;font:700 1rem var(--f-body);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:1.5px solid var(--ink);box-shadow:4px 4px 0 var(--copper);cursor:pointer;padding:0 22px;justify-self:start;transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+button.go:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--copper)}
+#sent{margin:0;font-size:var(--s-1);min-height:1.4em;color:var(--ink-2)}
+
+/* faq */
+details{border-top:1.5px solid var(--ink)}
+details:last-of-type{border-bottom:1.5px solid var(--ink)}
+summary{list-style:none;cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;padding:10px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--f-display);font-size:2rem;line-height:1;color:var(--copper);transition:transform .25s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;max-width:62ch;color:var(--ink-2)}
+.faq{max-width:820px;margin-top:28px}
+
+footer{background:var(--ink);color:var(--paper);padding:56px var(--gut) 32px}
+footer .big{font-family:var(--f-display);font-weight:700;font-size:clamp(3rem,13vw,8rem);line-height:.9;text-transform:uppercase;text-decoration:none;display:inline-block}
+footer .big:hover{color:var(--brass)}
+footer .cols{display:grid;gap:24px;margin-top:28px;font-size:var(--s-1);color:#C9D6D8}
+@media(min-width:700px){footer .cols{grid-template-columns:repeat(3,1fr)}}
+footer .samp{margin-top:40px;padding-top:18px;border-top:1px solid rgba(242,236,221,.3);font-size:.78rem;color:#B6C6C9}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="strip" aria-label="Emergency line"><div>
+  <span><i class="live" aria-hidden="true"></i>Emergency line open now, <b>24 hours</b></span>
+  <a href="tel:+15550142290">(555) 014-2290</a>
+</div></aside>
+<header class="top">
+  <a class="brand" href="#top">Halvorsen<br>Pipe &amp; Heat<small>PLUMBING / HEATING / EST. 2009</small></a>
+  <nav class="main" aria-label="Sections">
+    <a href="#prices">Prices</a><a href="#leak">Water on the floor?</a><a href="#area">Area</a><a href="#faq">Questions</a>
+  </nav>
+  <a class="tel" href="#book">Book a visit</a>
+</header>
+<main id="main">
+<section class="hero" id="top">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Licensed. Insured. Two vans, five plumbers.</p>
+      <h1>Leak at <span style="display:inline;color:inherit;white-space:nowrap">2 a.m.?</span> <span>A plumber picks up.</span></h1>
+      <p class="lead">Halvorsen Pipe &amp; Heat fixes leaks, drains, water heaters and boilers across Eastgate, Millbrook and the river towns. One flat call-out fee, a written price before we start, and the same two vans every time.</p>
+      <a class="dispatch" href="tel:+15550142290"><span class="k">Dispatch. A person answers, any hour</span><span class="n num">(555) 014-2290</span></a>
+      <a class="sub-link" href="#book">Not an emergency? Ask for a visit window</a>
+      <ul class="facts">
+        <li><b>$89</b>Call-out fee, taken off the bill if you go ahead</li>
+        <li><b>60 min</b>Arrival window, and we call when we're 15 out</li>
+        <li><b>12 mo</b>Parts and labour guarantee on every repair</li>
+      </ul>
+    </div>
+    <figure class="cut">
+      <svg viewBox="0 0 480 560" role="img" aria-labelledby="cuttitle cutdesc">
+        <title id="cuttitle">Cutaway of a 40 gallon water heater with its supply pipes</title>
+        <desc id="cutdesc">Cold supply pipe enters from the left through a shutoff valve and drops into the tank. Hot pipe leaves the top with a pressure gauge. A relief valve sits on the tank side and a drain valve at the base.</desc>
+        <defs>
+          <pattern id="tick" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 12H12M12 0V12" stroke="#0F2B33" stroke-opacity=".08"/></pattern>
+          <clipPath id="tankclip"><rect x="250" y="190" width="190" height="320" rx="22"/></clipPath>
+        </defs>
+        <rect width="480" height="560" fill="url(#tick)"/>
+        <!-- tank -->
+        <g clip-path="url(#tankclip)">
+          <rect x="250" y="190" width="190" height="320" fill="#EBC9B2"/>
+          <rect x="250" y="320" width="190" height="190" fill="#BCD2DC"/>
+          <path d="M250 320c24-8 40 8 64 0s40 8 64 0 40 8 62 0" fill="none" stroke="#0F2B33" stroke-width="2" stroke-dasharray="6 5"/>
+          <path d="M345 190v300" stroke="#0F2B33" stroke-width="2.5" stroke-dasharray="3 6"/>
+          <rect x="396" y="205" width="9" height="240" fill="#A3451A" stroke="#0F2B33" stroke-width="2"/>
+        </g>
+        <rect x="250" y="190" width="190" height="320" rx="22" fill="none" stroke="#0F2B33" stroke-width="4"/>
+        <text x="266" y="228" font-size="15" font-family="Plex Mono,monospace" fill="#0F2B33" font-weight="700">HOT</text>
+        <text x="266" y="470" font-size="15" font-family="Plex Mono,monospace" fill="#0F2B33" font-weight="700">COLD</text>
+        <!-- dimension -->
+        <path d="M222 190v320M214 190h16M214 510h16" stroke="#0F2B33" stroke-width="1.5" fill="none"/>
+        <text transform="translate(206 350) rotate(-90)" text-anchor="middle" font-size="15" font-family="Plex Mono,monospace" fill="#0F2B33" font-weight="700">40 GAL</text>
+        <!-- pipes: outline then fill -->
+        <g fill="none" stroke-linejoin="round">
+          <path d="M16 150H300V196" stroke="#0F2B33" stroke-width="20"/>
+          <path d="M16 150H300V196" stroke="#1D5E8A" stroke-width="13"/>
+          <path d="M385 196V84H16" stroke="#0F2B33" stroke-width="20"/>
+          <path d="M385 196V84H16" stroke="#B3261E" stroke-width="13"/>
+          <path d="M16 150H300V196" stroke="#fff" stroke-opacity=".7" stroke-width="3" class="flow"/>
+          <path d="M385 196V84H16" stroke="#fff" stroke-opacity=".7" stroke-width="3" class="flow"/>
+        </g>
+        <!-- valve on cold line -->
+        <g stroke="#0F2B33" stroke-width="3">
+          <path d="M96 128l34 44v-44l-34 44z" fill="#E0AE4A"/>
+          <path d="M113 150V104" fill="none"/>
+          <ellipse cx="113" cy="100" rx="26" ry="8" fill="#A3451A"/>
+        </g>
+        <!-- gauge on hot line -->
+        <g stroke="#0F2B33" stroke-width="3">
+          <path d="M215 84V58" fill="none"/>
+          <circle cx="215" cy="32" r="28" fill="#F2ECDD"/>
+          <path d="M215 32l13-14" stroke-width="3.5" fill="none" stroke="#B3261E"/>
+          <path d="M195 46a24 24 0 0 1 40 0" fill="none" stroke-width="1.5" stroke-dasharray="2 4"/>
+        </g>
+        <!-- T&P valve -->
+        <g stroke="#0F2B33" stroke-width="3" fill="#E0AE4A">
+          <rect x="440" y="248" width="26" height="34"/>
+          <path d="M466 265h6v72" fill="none"/>
+        </g>
+        <!-- drain valve -->
+        <g stroke="#0F2B33" stroke-width="3" fill="#E0AE4A">
+          <rect x="296" y="510" width="30" height="22"/><rect x="326" y="516" width="26" height="10" fill="#A3451A"/>
+        </g>
+        <!-- section line -->
+        <path d="M16 548H464" stroke="#0F2B33" stroke-width="1.5" stroke-dasharray="14 5 3 5"/>
+        <text x="16" y="540" font-size="13" font-family="Plex Mono,monospace" fill="#34535B">SECTION A-A / NOT TO SCALE</text>
+        <!-- callouts -->
+        <g font-size="15" font-family="Plex Mono,monospace" font-weight="700" fill="#F2ECDD" text-anchor="middle">
+          <circle cx="62" cy="196" r="14" fill="#0F2B33"/><text x="62" y="201">1</text>
+          <circle cx="262" cy="32" r="14" fill="#0F2B33"/><text x="262" y="37">2</text>
+          <circle cx="455" cy="224" r="14" fill="#0F2B33"/><text x="455" y="229">3</text>
+          <circle cx="440" cy="498" r="14" fill="#0F2B33"/><text x="440" y="503">4</text>
+        </g>
+        <path d="M70 184L100 168M452 238L452 262M432 490L350 522M248 38L240 36" stroke="#0F2B33" stroke-width="1.5" fill="none"/>
+      </svg>
+      <figcaption>
+        <ol>
+          <li><b>1</b><span>Main shutoff. Quarter-turn it first, every time.</span></li>
+          <li><b>2</b><span>Pressure gauge. Over 80 psi wears fittings out early.</span></li>
+          <li><b>3</b><span>Relief valve. If it drips, call us. Never cap it.</span></li>
+          <li><b>4</b><span>Drain valve. Flushed yearly, a tank lasts years longer.</span></li>
+        </ol>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <p class="eyebrow">Fittings schedule</p>
+  <h2>What it costs</h2>
+  <p class="lede">Typical jobs, typical prices. You get the real number in writing before we pick up a tool, and it doesn't change unless you ask us to do more.</p>
+  <table class="sched">
+    <caption>Typical jobs, time on site and starting price</caption>
+    <thead><tr><th scope="col">No.</th><th scope="col">Job</th><th scope="col">Usually</th><th scope="col" style="text-align:right">From</th></tr></thead>
+    <tbody>
+      <tr><td>01</td><td class="job">Dripping tap or shower head<small>Washers, cartridges, seats</small></td><td class="when">Under 1 hr</td><td class="price"><i>from</i>$95</td></tr>
+      <tr><td>02</td><td class="job">Blocked sink, bath or floor drain<small>Cable or jet, no chemicals</small></td><td class="when">About 1 hr</td><td class="price"><i>from</i>$140</td></tr>
+      <tr><td>03</td><td class="job">Toilet running, leaking or replaced<small>Fill valve, flapper, wax ring, new pan</small></td><td class="when">1 to 2 hrs</td><td class="price"><i>from</i>$160</td></tr>
+      <tr><td>04</td><td class="job">Burst or leaking pipe, made safe<small>Isolate, repair, test under pressure</small></td><td class="when">1 to 3 hrs</td><td class="price"><i>from</i>$185</td></tr>
+      <tr><td>05</td><td class="job">Radiators bled and balanced<small>Up to six, with pressure check</small></td><td class="when">About 1 hr</td><td class="price"><i>from</i>$120</td></tr>
+      <tr><td>06</td><td class="job">Boiler service and safety check<small>Written report for your records</small></td><td class="when">1.5 hrs</td><td class="price"><i>from</i>$210</td></tr>
+      <tr><td>07</td><td class="job">Sewer line camera inspection<small>Video and a plain-English summary</small></td><td class="when">About 1 hr</td><td class="price"><i>from</i>$260</td></tr>
+      <tr><td>08</td><td class="job">Water heater, 40 gal, supplied and fitted<small>Old tank taken away</small></td><td class="when">Half a day</td><td class="price"><i>from</i>$1,450</td></tr>
+    </tbody>
+  </table>
+  <p class="fine"><b>$89 call-out</b> covers travel and diagnosis, and comes off the final bill if you go ahead. Evenings after 8 pm, Sundays and public holidays add $90. Prices are for a standard job in a house with normal access.</p>
+</section>
+
+<section class="bg-ink" id="leak">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <p class="eyebrow">Before we get there</p>
+  <h2>Water on the floor? Do these four things.</h2>
+  <p class="lede">None of it needs tools. Most of the damage in a burst-pipe call comes from the twenty minutes before anyone shuts the water off.</p>
+  <ol class="steps">
+    <li><div><h3>Shut the main</h3><p>It's usually where the supply pipe enters the house: a basement wall, a utility cupboard, or beside the water meter. Turn the lever a quarter turn, or the wheel clockwise.</p></div></li>
+    <li><div><h3>Heater off</h3><p>Switch the water heater off at the unit or its breaker. A heater running with no water coming in can damage itself.</p></div></li>
+    <li><div><h3>Drain the line</h3><p>Open the lowest cold tap in the house and flush a toilet. That lets the pressure out of the pipes and slows the leak.</p></div></li>
+    <li><div><h3>Photograph, then call</h3><p>Take pictures of the water and what it touched for your insurer. Lift anything valuable off the floor. Then ring dispatch and tell us what you've shut off.</p></div></li>
+  </ol>
+</section>
+
+<section id="area">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <div class="split">
+    <div>
+      <p class="eyebrow">Who turns up</p>
+      <h2>Two vans. One phone.</h2>
+      <p class="lede">Halvorsen started in 2009 with one van and a borrowed drain cable. Now it's two vans and five plumbers, and the person who answers the phone has been inside most of the houses we send people to.</p>
+      <dl class="spec" style="margin-top:28px">
+        <dt>Licence</dt><dd>On every invoice</dd>
+        <dt>Insurance</dt><dd>$2M liability</dd>
+        <dt>Gas work</dt><dd>Registered fitter only</dd>
+        <dt>Payment</dt><dd>Card, transfer, cash</dd>
+      </dl>
+    </div>
+    <div>
+      <p class="eyebrow">Where we work</p>
+      <h2>Eastgate and the river towns</h2>
+      <ul class="areas"><li>Eastgate</li><li>Millbrook</li><li>Harlow Park</li><li>Riverside</li><li>Dunmore</li><li>Old Quay</li><li>St. Anne's Heights</li><li>Westfield</li></ul>
+      <dl class="spec" style="margin-top:28px">
+        <dt>Mon to Fri</dt><dd>7:00 to 18:00</dd>
+        <dt>Saturday</dt><dd>8:00 to 14:00</dd>
+        <dt>Emergencies</dt><dd>Every hour, every day</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <p class="eyebrow">Not urgent</p>
+  <h2>Ask for a visit window</h2>
+  <p class="lede">Tell us what's wrong and when you're home. We call back within the hour during working hours with a window and a price range.</p>
+  <form id="f" novalidate>
+    <div><label for="n">Your name</label><input id="n" name="name" autocomplete="name"></div>
+    <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel"></div>
+    <div><label for="w">What's happening</label><textarea id="w" name="what"></textarea></div>
+    <button class="go" type="submit">Request a call-back</button>
+    <p id="sent" role="status"></p>
+  </form>
+</section>
+
+<section id="faq">
+  <div class="tee" aria-hidden="true"><i></i></div>
+  <p class="eyebrow">Questions we get</p>
+  <h2>Before you ring</h2>
+  <div class="faq">
+    <details><summary>Do you charge to give a quote?</summary><p>The $89 call-out covers a visit and a written quote. If you go ahead with us it comes off the bill. If you don't, you keep the quote.</p></details>
+    <details><summary>Can you come the same day?</summary><p>Leaks, no heat and no hot water are same day, always. Routine work such as a dripping tap is usually within two working days.</p></details>
+    <details><summary>Do you work on gas boilers?</summary><p>Yes. Gas work is done only by our registered fitter, and you get a safety record when it's finished.</p></details>
+    <details><summary>What if the fix doesn't hold?</summary><p>Repairs carry a 12-month guarantee on parts and labour. Ring the same number and we come back, no second call-out fee.</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="big num" href="tel:+15550142290">(555) 014-2290</a>
+  <div class="cols">
+    <div><b>Halvorsen Pipe &amp; Heat</b><br>14 Quay Lane, Eastgate</div>
+    <div><b>Hours</b><br>Mon to Fri 7:00 to 18:00<br>Sat 8:00 to 14:00<br>Emergency line 24/7</div>
+    <div><b>Also</b><br>Boilers, radiators, sewer camera, water heater swaps</div>
+  </div>
+  <p class="samp">Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</p>
+</footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample page, so nothing was sent. On your site this goes straight to your phone.'});
+</script>
+</body>
+</html>

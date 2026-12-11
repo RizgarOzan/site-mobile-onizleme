@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stoneoven Bakehouse | Sourdough and morning pastries, with the bake times</title>
+<meta name="description" content="Stoneoven Bakehouse bakes sourdough, rye and croissants in a stone-deck oven. See what comes out at what time, what each loaf costs, opening hours, and how to reserve a loaf.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14284b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314284b'/%3E%3Cellipse cx='16' cy='18' rx='11' ry='8' fill='%23c98a3b'/%3E%3Cpath d='M9 18l5-6M14 20l6-7M19 21l5-6' stroke='%23f7f1e3' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Stoneoven Bakehouse, top of page">Stoneoven</a>
+    <nav aria-label="Sections"><a href="#times">Bake times</a><a href="#loaves">Loaves</a><a href="#visit">Hours</a><a href="#faq">Questions</a></nav>
+    <a class="btn navy" href="#reserve">Reserve a loaf</a>
+  </div>
+</header>
+
+<main id="main">
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap">
+    <div class="sign">
+      <div>
+        <p class="kicker rise">Stone-deck bakery &middot; Tuesday to Sunday</p>
+        <h1 class="rise d2">Fresh bread, five times a day.</h1>
+        <p class="lede rise d3">Dough rests in the fridge overnight, goes into the oven at half past four, and is on the shelf by six. Come at <em>10:30</em> for the second bake, or at three for baguettes.</p>
+        <p class="nowbox rise d3" id="now"><span>Next from the oven</span> <b class="sansnum" id="now-t">06:00</b></p>
+        <div class="cta rise d3">
+          <a class="btn" href="#times">See today's bake times</a>
+          <a class="btn alt" href="#reserve">Reserve a loaf</a>
+        </div>
+      </div>
+      <div class="loaf rise d2">
+        <svg viewBox="0 0 440 340" role="img" aria-labelledby="l-t l-d">
+          <title id="l-t">A scored sourdough loaf on a striped cloth</title>
+          <desc id="l-d">A round loaf with five curved cuts opened into pale ears, resting on a blue and white linen cloth.</desc>
+          <defs>
+            <pattern id="cloth" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#f7f1e3"/><rect width="14" height="28" fill="#1f3a68"/></pattern>
+          </defs>
+          <g fill="none" stroke="#f7f1e3" stroke-width="4" stroke-linecap="round"><path class="steam" d="M150 50c-12-10 12-18 0-30"/><path class="steam b" d="M220 40c-12-10 12-18 0-30"/><path class="steam c" d="M290 50c-12-10 12-18 0-30"/></g>
+          <rect x="20" y="236" width="400" height="86" rx="10" fill="url(#cloth)"/>
+          <ellipse cx="220" cy="226" rx="185" ry="22" fill="#0d1b35" opacity=".55"/>
+          <path d="M40 180c0-72 82-110 180-110s180 38 180 110c0 40-80 62-180 62S40 220 40 180z" fill="#8f4a12"/>
+          <path d="M54 176c0-62 74-96 166-96s166 34 166 96c0 34-72 54-166 54S54 210 54 176z" fill="#c98a3b"/>
+          <path d="M70 150c20-42 80-62 150-62" fill="none" stroke="#e5ad5c" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+          <g fill="none" stroke="#f7f1e3" stroke-width="9" stroke-linecap="round">
+            <path d="M120 196c18-38 44-66 80-82"/><path d="M168 208c20-40 50-70 90-84"/><path d="M220 212c22-38 56-64 96-74"/><path d="M270 208c18-28 44-48 74-56"/><path d="M96 178c10-24 26-44 46-56"/>
+          </g>
+          <g fill="#f7f1e3" opacity=".85"><circle cx="300" cy="118" r="2.5"/><circle cx="318" cy="130" r="2"/><circle cx="150" cy="130" r="2"/><circle cx="196" cy="100" r="2.5"/><circle cx="334" cy="176" r="2"/><circle cx="110" cy="214" r="2"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="times" style="padding-top:clamp(20px,4vw,40px)">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker c">Today's bakes</p><h2 style="margin-top:14px">What comes out, and when.</h2></div>
+      <p>We bake in rounds so the shelf is never full of yesterday. If you want something specific, come in the half hour after it comes out.</p>
+    </div>
+    <div class="board">
+      <ol id="runs">
+        <li class="run" data-h="6"><time class="sansnum">06:00</time><h3>Sourdough and rye</h3><p>Country loaf, rye and caraway, seeded wholemeal.</p><span class="gone">Gone by 11:00</span></li>
+        <li class="run" data-h="7"><time class="sansnum">07:00</time><h3>Pastries</h3><p>Croissants, pain au chocolat, cardamom knots.</p><span class="gone">Gone by 10:00</span></li>
+        <li class="run" data-h="10.5"><time class="sansnum">10:30</time><h3>Second bake</h3><p>Rosemary focaccia, seeded loaf, olive rolls.</p><span class="gone">Gone by 14:00</span></li>
+        <li class="run" data-h="12.5"><time class="sansnum">12:30</time><h3>Savoury</h3><p>Cheese and chive buns, sausage rolls.</p><span class="gone">Gone by 15:00</span></li>
+        <li class="run" data-h="15"><time class="sansnum">15:00</time><h3>Last bake</h3><p>Baguettes, warm. Half price after 15:45.</p><span class="gone">Closes 16:00</span></li>
+      </ol>
+    </div>
+    <p class="sold">Times are examples and shift a little with the weather. On Sundays we run the first three bakes and close at one.</p>
+  </div>
+</section>
+
+<section id="loaves" class="shelf">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker c">The shelf</p><h2 style="margin-top:14px">Plain names, honest numbers.</h2></div>
+      <p>Every loaf says what is in it and how long it took. Weights are baked weights. Slicing is free, just ask.</p>
+    </div>
+    <div class="loaves">
+      <article class="item"><h3>Country sourdough</h3><span class="price">$7.50</span><div class="facts"><span>800 g</span><span>78% hydration</span><span>24 h ferment</span></div><p>White flour with a fifth wholewheat. Thick crust, open crumb, tastes lightly of cream.</p></article>
+      <article class="item"><h3>Rye and caraway</h3><span class="price">$7.00</span><div class="facts"><span>700 g</span><span>60% rye</span><span>20 h ferment</span></div><p>Dense and a little sour. Keeps for five days, better on day two.</p></article>
+      <article class="item"><h3>Seeded wholemeal</h3><span class="price">$7.80</span><div class="facts"><span>800 g</span><span>sesame, sunflower, flax</span></div><p>Soaked seeds go in the dough and on the crust. Good toasted.</p></article>
+      <article class="item"><h3>Baguette</h3><span class="price">$3.20</span><div class="facts"><span>250 g</span><span>same day only</span></div><p>Yeasted, crisp, made to be eaten before it cools.</p></article>
+      <article class="item"><h3>Rosemary focaccia</h3><span class="price">$6.00</span><div class="facts"><span>400 g slab</span><span>olive oil, sea salt</span></div><p>Sold by the slab or cut to order. Warm at 10:30.</p></article>
+      <article class="item"><h3>Croissant</h3><span class="price">$3.40</span><div class="facts"><span>81 layers</span><span>3 days to make</span></div><p>All-butter, laminated by hand. Pain au chocolat is $3.80, the cardamom knot $3.90.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="kicker c">Why it takes a day</p><h2 style="margin-top:14px">From flour to shelf in 17 hours.</h2></div>
+      <p>No shortcuts and no added yeast in the sourdough. The cold night in the fridge is where the flavour comes from.</p>
+    </div>
+    <ol>
+      <li><span class="tr">13:00, day before</span><div><b>Mix the dough</b><span>Flour, water, salt and the starter, which is fed every morning.</span></div></li>
+      <li><span class="tr">14:00 to 18:00</span><div><b>Bulk ferment</b><span>The dough is folded every 45 minutes until it is airy and strong.</span></div></li>
+      <li><span class="tr">18:30</span><div><b>Shape</b><span>Divided by hand, shaped, and set in floured baskets.</span></div></li>
+      <li><span class="tr">19:00 to 04:00</span><div><b>Cold proof</b><span>Nine hours in the fridge. This is the sour, the crust and the blisters.</span></div></li>
+      <li><span class="tr">04:30</span><div><b>Into the oven</b><span>Stone deck at 250 degrees, with steam for the first twelve minutes.</span></div></li>
+      <li><span class="tr">06:00</span><div><b>On the shelf</b><span>Still crackling when the door opens.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="visit" class="shelf">
+  <div class="wrap two">
+    <div>
+      <p class="kicker c">Open</p>
+      <h2 style="font-size:var(--s-3);color:var(--navy);margin:14px 0 28px;max-width:11ch">Early, until the bread is gone.</h2>
+      <table aria-label="Opening hours"><tbody>
+        <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+        <tr data-d="2"><th scope="row">Tuesday</th><td>6:30am to 4pm</td></tr>
+        <tr data-d="3"><th scope="row">Wednesday</th><td>6:30am to 4pm</td></tr>
+        <tr data-d="4"><th scope="row">Thursday</th><td>6:30am to 4pm</td></tr>
+        <tr data-d="5"><th scope="row">Friday</th><td>6:30am to 4pm</td></tr>
+        <tr data-d="6"><th scope="row">Saturday</th><td>7am to 3pm</td></tr>
+        <tr data-d="0"><th scope="row">Sunday</th><td>7am to 1pm</td></tr>
+      </tbody></table>
+    </div>
+    <div>
+      <p class="kicker c">Find us</p>
+      <h2 style="font-size:var(--s-3);color:var(--navy);margin:14px 0 20px;max-width:11ch">Round the back of the square.</h2>
+      <p style="max-width:44ch;font-size:var(--s-1);line-height:1.35">9 Granary Row, behind the clock tower. We bake for the old quarter and the streets either side of the canal, and deliver to cafes and restaurants within ten minutes of the shop.</p>
+      <p class="note">There is a bench by the door and a bike rail. We take cards and cash. A queue out the door at 7:30 on a Saturday is normal and moves quickly.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head"><div><p class="kicker c">Questions</p><h2 style="margin-top:14px">Before you come in.</h2></div></div>
+    <div class="faq">
+      <details><summary>Can I reserve a loaf?</summary><p>Yes, and on Saturdays it is a good idea. Message or call by 6pm the day before. We put your name on the bag and hold it until noon.</p></details>
+      <details><summary>What about allergies?</summary><p>Everything we bake contains wheat. The seeded loaf has sesame, and the pastries have butter, milk and eggs. We handle nuts in the same room, so we cannot promise anything is nut free.</p></details>
+      <details><summary>Do you do wholesale for cafes?</summary><p>Yes. Fixed morning delivery, minimum order of ten loaves, and you can tell us the bake you want on the card. Ask for a price sheet.</p></details>
+      <details><summary>How should I keep the bread?</summary><p>Cut side down on a board for the first day, then in a paper bag. Freeze sliced if you will not finish it in three days, and toast from frozen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="preorder">
+  <div class="wrap">
+    <h2>Hold a loaf for tomorrow.</h2>
+    <p>Tell us what and what time. We will have it bagged with your name on it.</p>
+    <a class="btn" href="tel:+15550168">Call 555&#8209;0168</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Stoneoven Bakehouse &middot; 9 Granary Row</span>
+    <span>Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</span>
+  </div>
+</footer>
+<script>
+(function(){
+  var n=new Date(),d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+  var r=document.querySelectorAll('tr[data-d]');for(var i=0;i<r.length;i++){if(+r[i].getAttribute('data-d')===d)r[i].className='today';}
+  var runs=document.querySelectorAll('.run'),nx=null;
+  for(var j=0;j<runs.length;j++){if(+runs[j].getAttribute('data-h')>h){nx=runs[j];break;}}
+  var t=document.getElementById('now-t');
+  if(nx&&d!==1){nx.className+=' next';t.textContent=nx.querySelector('time').textContent;}
+  else{t.textContent='06:00 tomorrow';}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* BAKE-HOUR ENAMEL SIGN: Stoneoven Bakehouse. Flour paper, navy enamel, butter yellow. Alfa Slab One + Crimson Pro. */
+@font-face{font-family:"Alfa Slab One";src:url("fonts/alfa.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:"Crimson Pro";src:url("fonts/crimson.woff") format("woff");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Crimson Pro";src:url("fonts/crimson-italic.woff") format("woff");font-weight:200 900;font-style:italic;font-display:swap}
+:root{
+  --flour:#f7f1e3; --flour-2:#ece3cd;
+  --navy:#14284b; --navy-2:#1f3a68;
+  --butter:#f4c64a; --crust:#8f4a12; --loaf:#c98a3b;
+  --ink:#1b1f2a; --ink-2:#4a4f5c;   /* 14:1 / 7.6:1 on flour */
+  --s--1:clamp(.85rem,.82rem + .12vw,.92rem);
+  --s-0:clamp(1.1rem,1.05rem + .2vw,1.22rem);       /* serif reads small, so base is larger */
+  --s-1:clamp(1.35rem,1.2rem + .6vw,1.75rem);
+  --s-2:clamp(1.8rem,1.4rem + 1.6vw,2.8rem);
+  --s-3:clamp(2.4rem,1.7rem + 3vw,4.4rem);
+  --s-4:clamp(2.6rem,1.5rem + 5vw,4.8rem);
+  --slab:"Alfa Slab One",Georgia,serif;
+  --serif:"Crimson Pro",Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--flour);color:var(--ink);font:400 var(--s-0)/1.5 var(--serif);overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}p{margin:0}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 6px var(--butter)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:var(--flour);padding:12px 16px;z-index:50}
+.skip:focus{left:8px}
+.wrap{width:min(1160px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:var(--slab);font-weight:400;margin:0;line-height:1.04;letter-spacing:.005em}
+.kicker{font:700 var(--s--1)/1 var(--serif);letter-spacing:.2em;text-transform:uppercase}
+.sansnum{font-variant-numeric:tabular-nums lining-nums}
+
+.bar{background:var(--flour);border-bottom:3px solid var(--navy);position:sticky;top:0;z-index:20}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:62px}
+.mark{font:400 1.25rem/1 var(--slab);text-decoration:none;color:var(--navy);min-height:44px;display:flex;align-items:center}
+.bar nav{display:none;gap:26px;font-weight:600;font-size:1.05rem}
+.bar nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:3px solid transparent}
+.bar nav a:hover{border-color:var(--butter)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--butter);color:var(--navy);font:400 1rem/1 var(--slab);text-decoration:none;border-radius:999px;border:3px solid var(--navy);transition:transform .2s var(--ease),background .2s}
+.btn:hover{background:var(--flour);transform:translateY(-2px)}
+.btn.navy{background:var(--navy);color:var(--butter)}
+.btn.navy:hover{background:var(--navy-2)}
+
+/* the enamel sign (hero) */
+.hero{padding:clamp(20px,4vw,48px) 0 clamp(40px,6vw,80px)}
+.sign{position:relative;background:var(--navy);color:var(--flour);border-radius:28px;padding:clamp(52px,6vw,72px) clamp(26px,5vw,64px) clamp(30px,5vw,64px);box-shadow:inset 0 0 0 6px var(--navy),inset 0 0 0 9px var(--butter),0 10px 0 -2px #0d1b35;display:grid;gap:32px;overflow:hidden}
+.sign::before,.sign::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--flour);top:22px;left:22px}
+.sign::after{left:auto;right:22px}
+.sign>*{min-width:0}
+.sign .kicker{color:var(--butter)}
+.sign h1{font-size:var(--s-4);color:var(--butter);margin-top:16px;text-wrap:balance}
+.sign .lede{font-size:var(--s-1);line-height:1.35;margin-top:22px;max-width:30ch}
+.sign .lede em{color:var(--butter)}
+.cta{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:28px}
+.sign .btn{border-color:var(--butter)}
+.sign .btn.alt{background:transparent;color:var(--flour);border-color:var(--flour)}
+.sign .btn.alt:hover{background:var(--flour);color:var(--navy)}
+.nowbox{margin-top:26px;display:inline-flex;gap:12px;align-items:center;border:2px solid var(--butter);border-radius:8px;padding:10px 16px;font-weight:600;font-size:1.05rem}
+.nowbox b{font:400 1.4rem/1 var(--slab);color:var(--butter)}
+.loaf svg{width:100%;height:auto}
+
+/* timetable */
+section{padding:clamp(56px,9vw,120px) 0}
+.head{display:grid;gap:14px;margin-bottom:36px}
+.head h2{font-size:var(--s-3);color:var(--navy);max-width:14ch}
+.head p{max-width:54ch;font-size:var(--s-1);line-height:1.35;color:var(--ink-2)}
+.kicker.c{color:var(--crust)}
+.board{background:var(--navy);color:var(--flour);border-radius:20px;padding:6px;box-shadow:0 8px 0 -2px #0d1b35}
+.board ol{list-style:none;margin:0;padding:0}
+.run{display:grid;grid-template-columns:6.6rem 1fr;gap:4px 14px;align-items:center;padding:16px 14px;border-bottom:1px solid #35527f}
+.run:last-child{border-bottom:0}
+.run time{font:400 1.5rem/1 var(--slab);color:var(--butter);background:#0d1b35;padding:10px 8px;border-radius:6px;text-align:center;letter-spacing:.02em}
+.run h3{font:400 var(--s-1)/1.1 var(--slab)}
+.run p{grid-column:2;font-size:1.02rem;color:#d6dbe6}
+.run .gone{grid-column:2;font-weight:700;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;color:var(--butter)}
+.run.next{background:var(--navy-2);border-radius:12px}
+.run.next::after{content:none}
+.sold{margin-top:22px;max-width:60ch;color:var(--ink-2)}
+
+/* price list as loaf tags */
+.shelf{background:var(--flour-2)}
+.loaves{display:grid;gap:0;border-top:3px solid var(--navy)}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:20px 0;border-bottom:3px solid var(--navy);align-items:baseline}
+.item h3{font-size:var(--s-1);color:var(--navy)}
+.item .price{font:400 var(--s-1)/1 var(--slab);color:var(--navy)}
+.item p{grid-column:1/-1;max-width:54ch;color:var(--ink-2)}
+.item .facts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px;font-weight:700;font-size:.92rem;color:var(--crust);letter-spacing:.04em}
+
+/* 24-hour process */
+.proc ol{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.proc li{display:grid;grid-template-columns:7.2rem 1fr;gap:16px;padding:18px 0 18px 0;border-left:6px solid var(--butter);padding-left:18px;margin-left:6px;position:relative}
+.proc li::before{content:"";position:absolute;left:-13px;top:24px;width:20px;height:20px;border-radius:50%;background:var(--navy);border:4px solid var(--butter)}
+.proc b{display:block;margin-bottom:4px;font:400 1.15rem/1.2 var(--slab);color:var(--navy)}
+.proc span{color:var(--ink-2)}
+.proc .tr{font-weight:700;color:var(--crust);display:block;font-size:.95rem;letter-spacing:.05em}
+
+.two{display:grid;gap:44px}
+table{width:100%;border-collapse:collapse;border-top:3px solid var(--navy)}
+th,td{padding:15px 0;border-bottom:2px solid var(--navy);text-align:left;font-weight:500}
+td{text-align:right;font-weight:700;font-variant-numeric:tabular-nums lining-nums}
+tr.today{background:var(--butter)}tr.today th{padding-left:12px}tr.today td{padding-right:12px}
+.note{margin-top:20px;padding-left:16px;border-left:6px solid var(--butter);max-width:52ch}
+
+details{border-top:3px solid var(--navy)}
+details:last-of-type{border-bottom:3px solid var(--navy)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:62px;padding:12px 0;font:400 var(--s-1)/1.15 var(--slab);color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.8rem;transition:transform .25s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;max-width:60ch;color:var(--ink-2)}
+.faq{max-width:860px}
+
+.preorder{background:var(--navy);color:var(--flour)}
+.preorder h2{font-size:var(--s-3);color:var(--butter);max-width:13ch}
+.preorder p{font-size:var(--s-1);line-height:1.35;max-width:44ch;margin-top:20px}
+.preorder .btn{margin-top:28px;min-height:56px}
+footer{padding:34px 0 56px;font-size:1rem;color:var(--ink-2)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:space-between}
+
+@media (prefers-reduced-motion:no-preference){
+  .rise{animation:rise .8s var(--ease) both}.rise.d2{animation-delay:.12s}.rise.d3{animation-delay:.26s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .steam{animation:steam 3.4s ease-in-out infinite}.steam.b{animation-delay:-1.2s}.steam.c{animation-delay:-2.3s}
+  @keyframes steam{0%,100%{opacity:.2;transform:translateY(0)}50%{opacity:.8;transform:translateY(-10px)}}
+}
+@media (min-width:760px){
+  .bar nav{display:flex}
+  .head{grid-template-columns:1fr 1fr;align-items:end;gap:48px}
+  .two{grid-template-columns:1fr 1fr;gap:72px}
+  .run{grid-template-columns:6.2rem 14rem 1fr 11rem;gap:20px;padding:18px 20px}
+  .run p,.run .gone{grid-column:auto}
+  .run .gone{text-align:right}
+  .loaves{grid-template-columns:1fr 1fr;column-gap:56px}
+  .proc li{grid-template-columns:9rem 1fr}
+}
+@media (min-width:1000px){
+  .sign{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center;gap:48px}
+}

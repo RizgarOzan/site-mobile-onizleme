@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernhill Garden &amp; Grounds | Lawn, beds and seasonal yard care</title>
+<meta name="description" content="Small garden and grounds crew. Mowing, seasonal cleanups, planting and mulch with a published price list, a month-by-month yard calendar and three yearly care plans. Send a photo of your yard for a quote.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f3d2b">
+<style>
+@font-face{font-family:"Young Serif";src:url(fonts/young-serif-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3-600.woff2) format("woff2");font-weight:600 700;font-display:swap}
+:root{
+ --cream:#f3ecd7;--cream-2:#e9dfc2;--leaf:#1f3d2b;--leaf-2:#2f5a3f;--sage:#a9b98a;--poppy:#a3341a;--poppy-hot:#c8452a;--ink:#1d2a21;--ink-2:#455246;--hair:rgba(29,42,33,.25);
+ --f-d:"Young Serif",Georgia,"Times New Roman",serif;--f-b:"Source Sans 3","Helvetica Neue",Arial,sans-serif;
+ --t-1:.84rem;--t0:1.0625rem;--t1:1.3rem;--t2:1.62rem;--t3:2.03rem;--t4:2.53rem;--t5:3.17rem;
+ --pad:clamp(1.2rem,4.5vw,3.2rem);--ease:cubic-bezier(.2,.8,.2,1)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:400 var(--t0)/1.6 var(--f-b);padding-bottom:68px}
+svg{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--poppy);outline-offset:3px}
+.on-dark :focus-visible,.top :focus-visible{outline-color:var(--cream)}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--cream);padding:.8rem 1rem;z-index:99}.skip:focus{left:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--f-d);font-weight:400;letter-spacing:-.01em;line-height:1.06}
+h2{font-size:clamp(2.2rem,5.6vw,3.6rem)}
+.eyebrow{font:600 var(--t-1)/1.2 var(--f-b);text-transform:uppercase;letter-spacing:.16em;color:var(--poppy)}
+.top{background:var(--leaf);color:var(--cream)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.mark{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-height:44px;white-space:nowrap}
+.mark b{font:400 1.4rem/1 var(--f-d)}.mark svg{width:28px;height:28px}
+.nav{display:none;gap:1.5rem}.nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;border-bottom:2px solid transparent}.nav a:hover{border-color:var(--sage)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.65rem 1.3rem;background:var(--poppy);color:#fff;font:600 1rem/1.1 var(--f-b);border-radius:999px;text-decoration:none;border:2px solid var(--poppy);transition:background .2s var(--ease),color .2s var(--ease)}
+.btn:hover{background:transparent;color:var(--poppy)}
+.on-dark .btn:hover,.top .btn:hover{color:var(--cream);border-color:var(--cream)}
+.btn.line{background:transparent;color:inherit;border-color:currentColor}.btn.line:hover{background:var(--cream);color:var(--leaf);border-color:var(--cream)}
+.hero{background:var(--leaf);color:var(--cream);padding:clamp(2rem,6vw,4.5rem) 0 clamp(3rem,7vw,5rem);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:repeating-linear-gradient(90deg,var(--cream) 0 14px,transparent 14px 28px);opacity:.0}
+.hero-grid{display:grid;gap:2.4rem;align-items:center}
+.hero .eyebrow{color:var(--sage)}
+.hero h1{font-size:clamp(2.9rem,9vw,5.6rem);margin:.9rem 0 1.2rem;line-height:1}
+.hero h1 i{font-style:normal;color:#f0a58e}
+.hero .lede{font-size:var(--t1);max-width:30ch;line-height:1.45;color:#e8e0c8}
+.acts{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.packet{background:var(--cream);color:var(--ink);border:3px solid var(--ink);border-radius:120px 120px 10px 10px;padding:1.4rem 1.2rem 0;max-width:380px;width:100%;margin:0 auto;transform:rotate(1.8deg);box-shadow:10px 10px 0 rgba(0,0,0,.35);position:relative;animation:rise .8s var(--ease) both}
+.packet::before{content:"";position:absolute;inset:8px;border:1.5px solid var(--ink);border-radius:112px 112px 6px 6px;pointer-events:none}
+.packet .bt{text-align:center;font:600 .72rem/1 var(--f-b);letter-spacing:.2em;text-transform:uppercase;color:var(--poppy);margin-top:.8rem}
+.botany{width:100%;height:auto}
+.botany .p{transform-origin:50% 402px;transform-box:view-box;animation:grow 1.1s var(--ease) both}
+.botany .p1{animation-delay:.25s;transform-origin:95px 402px}.botany .p2{animation-delay:.45s;transform-origin:180px 402px}.botany .p3{animation-delay:.65s;transform-origin:275px 402px}
+.packet .label{margin:0 -1.2rem;border-top:3px solid var(--ink);background:var(--cream-2);padding:.9rem 1rem 1.1rem;text-align:center;border-radius:0 0 7px 7px}
+.packet .label b{font:400 1.7rem/1 var(--f-d);display:block}
+.packet .label span{display:block;font:600 .72rem/1.4 var(--f-b);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-top:.35rem}
+.packet .label em{display:block;font-style:italic;font-size:.9rem;margin-top:.3rem;color:var(--ink-2)}
+@keyframes rise{from{opacity:0;transform:translateY(24px) rotate(1.8deg)}to{opacity:1;transform:rotate(1.8deg)}}
+@keyframes grow{from{opacity:0;transform:scaleY(.2)}to{opacity:1;transform:scaleY(1)}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{padding:clamp(3rem,8vw,5.5rem) 0;border-top:2px solid var(--ink)}
+section.alt{background:var(--cream-2)}
+.sh{display:grid;gap:.8rem;margin-bottom:2.2rem}.sh p:not(.eyebrow),.lead{max-width:50ch;font-size:var(--t1);line-height:1.45;color:var(--ink-2)}
+.fine{font-size:.9rem;color:var(--ink-2);margin-top:1.2rem}
+.leaders{list-style:none;padding:0;display:grid;max-width:900px}
+.leaders li{display:flex;align-items:baseline;gap:.9rem;padding:.9rem 0;border-bottom:1px solid var(--hair)}
+.leaders .n{flex:1;min-width:0}
+.leaders b{font:400 1.35rem/1.15 var(--f-d);display:block}
+.leaders small{display:block;color:var(--ink-2);font-size:.95rem;line-height:1.4;margin-top:.2rem;max-width:50ch}
+.leaders .p{font:600 1.1rem/1.1 var(--f-b);white-space:nowrap;color:var(--poppy);text-align:right}
+.two{display:grid;gap:2.4rem}
+.wheel-wrap{max-width:380px;margin:1.6rem 0 0}.wheel{width:100%;height:auto}
+.seasons{display:grid;gap:0;border:2px solid var(--ink);background:var(--cream)}
+.seasons .s{padding:1.2rem 1.2rem 1.3rem;border-bottom:2px solid var(--ink);border-left:12px solid var(--c)}
+.seasons .s:last-child{border-bottom:0}
+.s-sp{--c:#b4cc84}.s-su{--c:#ecc65c}.s-au{--c:#e39a68}.s-wi{--c:#bccbc3}
+.seasons h3{font-size:1.9rem;display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}.seasons h3 small{font:600 .8rem/1 var(--f-b);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.seasons ul{margin-top:.6rem;padding-left:1.1rem;display:grid;gap:.3rem}.seasons li::marker{color:var(--poppy)}
+.planbox{border:2px solid var(--ink);background:var(--cream-2);padding:.8rem;align-self:start}.planviz{width:100%;height:auto}
+.key{list-style:none;padding:0;display:grid;margin-top:1.4rem;border-top:1px solid var(--hair)}
+.key li{display:grid;grid-template-columns:2.2rem 1fr;gap:.9rem;padding:.7rem 0;border-bottom:1px solid var(--hair);align-items:center}
+.key .sw{width:2.2rem;height:2.2rem;border-radius:50%;border:2px solid var(--ink);font:600 .95rem/1 var(--f-b);font-style:normal;display:grid;place-items:center;color:var(--ink)}
+.key em{color:var(--ink-2)}
+.tw{overflow-x:auto;border:2px solid var(--ink);background:var(--cream)}
+.cmp{border-collapse:collapse;width:100%;min-width:640px}
+.cmp th,.cmp td{padding:.9rem 1rem;text-align:left;border-bottom:1px solid var(--hair);vertical-align:top}
+.cmp thead th{font:400 1.35rem/1.1 var(--f-d);border-bottom:2px solid var(--ink);background:var(--cream-2)}
+.cmp thead th b{display:block;font:600 .95rem/1.2 var(--f-b);color:var(--poppy);margin-top:.3rem}
+.cmp tbody th{font-weight:600;width:34%}.cmp tr:last-child>*{border-bottom:0}
+.hours{display:grid;border-top:2px solid var(--ink)}
+.hours div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--hair)}
+.hours dt{font:600 var(--t-1)/1.7 var(--f-b);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.faq{border-top:2px solid var(--ink)}.faq details{border-bottom:1px solid var(--hair)}
+.faq summary{cursor:pointer;list-style:none;min-height:56px;padding:1rem 2.8rem 1rem 0;font:400 1.35rem/1.2 var(--f-d);position:relative;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:.4rem;width:11px;height:11px;border-right:2.5px solid var(--poppy);border-bottom:2.5px solid var(--poppy);transform:rotate(45deg);transition:transform .2s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq p{padding:0 0 1.2rem;max-width:56ch}
+.cta{background:var(--leaf);color:var(--cream);border-top:0}
+.cta h2{margin:.8rem 0 1rem;max-width:14ch;font-size:clamp(2.6rem,7vw,4.8rem)}.cta .eyebrow{color:var(--sage)}.cta .lede{max-width:40ch;font-size:var(--t1);color:#e8e0c8}
+footer{background:var(--ink);color:var(--cream);padding:2rem 0 2.4rem}
+footer b{font:400 1.5rem/1 var(--f-d);display:block;margin-bottom:.4rem}footer p{font-size:.92rem;color:#d7d0b8}footer .note{margin-top:1rem}
+.dock{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 2fr;background:var(--leaf);z-index:20;border-top:2px solid var(--sage)}
+.dock a{display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--cream);text-decoration:none;font:600 1rem/1 var(--f-b)}
+.dock a:last-child{background:var(--poppy);color:#fff}.dock a:first-child{border-right:1px solid #4a6b57}
+.dock a:focus-visible{outline-color:#fff;outline-offset:-5px}
+@media(min-width:620px){.hours div{grid-template-columns:11rem 1fr}}
+@media(min-width:900px){
+ .nav{display:flex}.hero-grid{grid-template-columns:1.15fr .85fr}.two{grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+ #plan .two{grid-template-columns:1.1fr .9fr}
+ .dock{display:none}body{padding-bottom:0}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="mark" href="#top" aria-label="Fernhill Garden and Grounds, home"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 26V10M14 18C8 18 5 14 5 9c6 0 9 3 9 9zM14 14c6 0 9-3 9-8-6 0-9 3-9 8z" fill="none" stroke="#f3ecd7" stroke-width="2" stroke-linejoin="round"/></svg><b>Fernhill</b></a>
+  <nav class="nav" aria-label="Sections"><a href="#prices">Prices</a><a href="#year">Year calendar</a><a href="#plans">Yearly plans</a><a href="#faq">Questions</a></nav>
+  <a class="btn" href="tel:+15550128">Call 555-0128</a>
+ </div>
+</header>
+<main id="main">
+<div class="hero on-dark" id="top">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="eyebrow">Garden and grounds crew &nbsp;/&nbsp; Hardiness zone 6</p>
+   <h1>Your yard, <i>kept</i> through every season.</h1>
+   <p class="lede">Mowing, cleanups, beds and planting by a small crew you will see every visit. Prices are on this page, and so is the calendar of what happens when.</p>
+   <div class="acts">
+    <a class="btn" href="sms:+15550128?&body=Photo%20of%20my%20yard%20attached.%20Address%3A%20">Text a photo for a quote</a>
+    <a class="btn line" href="#year">See the yard calendar</a>
+   </div>
+  </div>
+  <div class="packet" role="group" aria-label="Seed-packet style illustration">
+   <svg class="botany" viewBox="0 0 360 440" role="img" aria-label="Botanical illustration: a field poppy in bloom, a male fern and a tuft of switchgrass">
+<path d="M20 402H340" stroke="#1d2a21" stroke-width="2"/><path d="M40 410H320M70 418H290" stroke="#1d2a21" stroke-width="1.2" opacity=".5"/>
+<g class="p p1">
+<path d="M95.0 402.0 L94.7 395.0 L94.2 388.0 L93.5 381.0 L92.7 374.0 L91.7 367.0 L90.6 360.0 L89.3 353.0 L87.9 346.0 L86.3 339.0 L84.6 332.0 L82.7 325.0 L80.6 318.0 L78.4 311.0 L76.0 304.0 L73.5 297.0 L70.8 290.0 L68.0 283.0 L65.0 276.0 L61.9 269.0 L58.6 262.0 L55.1 255.0 L51.5 248.0 L47.7 241.0 L43.8 234.0 L39.7 227.0 L35.5 220.0 L31.1 213.0 L26.6 206.0 L21.9 199.0 L17.0 192.0" fill="none" stroke="#1d2a21" stroke-width="2.4"/>
+<path transform="translate(93.5 381.0) rotate(-73.0)" d="M0 0C8.8 -11.2 8.8 -31.5 0 -45.0C-8.8 -31.5 -8.8 -11.2 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(93.5 381.0) rotate(-73.0)" d="M0 -2L0 -36.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(93.5 381.0) rotate(77.0)" d="M0 0C8.8 -11.2 8.8 -31.5 0 -45.0C-8.8 -31.5 -8.8 -11.2 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(93.5 381.0) rotate(77.0)" d="M0 -2L0 -36.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(91.7 367.0) rotate(-75.0)" d="M0 0C8.8 -12.4 8.8 -34.6 0 -49.5C-8.8 -34.6 -8.8 -12.4 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(91.7 367.0) rotate(-75.0)" d="M0 -2L0 -39.6" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(91.7 367.0) rotate(75.0)" d="M0 0C8.8 -12.4 8.8 -34.6 0 -49.5C-8.8 -34.6 -8.8 -12.4 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(91.7 367.0) rotate(75.0)" d="M0 -2L0 -39.6" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(89.3 353.0) rotate(-77.0)" d="M0 0C8.8 -13.5 8.8 -37.8 0 -54.0C-8.8 -37.8 -8.8 -13.5 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(89.3 353.0) rotate(-77.0)" d="M0 -2L0 -43.2" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(89.3 353.0) rotate(73.0)" d="M0 0C8.8 -13.5 8.8 -37.8 0 -54.0C-8.8 -37.8 -8.8 -13.5 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(89.3 353.0) rotate(73.0)" d="M0 -2L0 -43.2" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(86.3 339.0) rotate(-79.0)" d="M0 0C8.8 -14.6 8.8 -41.0 0 -58.6C-8.8 -41.0 -8.8 -14.6 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(86.3 339.0) rotate(-79.0)" d="M0 -2L0 -46.9" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(86.3 339.0) rotate(71.0)" d="M0 0C8.8 -14.6 8.8 -41.0 0 -58.6C-8.8 -41.0 -8.8 -14.6 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(86.3 339.0) rotate(71.0)" d="M0 -2L0 -46.9" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(82.7 325.0) rotate(-81.0)" d="M0 0C8.8 -15.2 8.8 -42.6 0 -60.9C-8.8 -42.6 -8.8 -15.2 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(82.7 325.0) rotate(-81.0)" d="M0 -2L0 -48.7" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(82.7 325.0) rotate(69.0)" d="M0 0C8.8 -15.2 8.8 -42.6 0 -60.9C-8.8 -42.6 -8.8 -15.2 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(82.7 325.0) rotate(69.0)" d="M0 -2L0 -48.7" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(78.4 311.0) rotate(-83.0)" d="M0 0C8.8 -14.1 8.8 -39.4 0 -56.3C-8.8 -39.4 -8.8 -14.1 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(78.4 311.0) rotate(-83.0)" d="M0 -2L0 -45.1" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(78.4 311.0) rotate(67.0)" d="M0 0C8.8 -14.1 8.8 -39.4 0 -56.3C-8.8 -39.4 -8.8 -14.1 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(78.4 311.0) rotate(67.0)" d="M0 -2L0 -45.1" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(73.5 297.0) rotate(-85.0)" d="M0 0C8.8 -12.9 8.8 -36.2 0 -51.8C-8.8 -36.2 -8.8 -12.9 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(73.5 297.0) rotate(-85.0)" d="M0 -2L0 -41.4" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(73.5 297.0) rotate(65.0)" d="M0 0C8.8 -12.9 8.8 -36.2 0 -51.8C-8.8 -36.2 -8.8 -12.9 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(73.5 297.0) rotate(65.0)" d="M0 -2L0 -41.4" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(68.0 283.0) rotate(-87.0)" d="M0 0C8.8 -11.8 8.8 -33.1 0 -47.2C-8.8 -33.1 -8.8 -11.8 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(68.0 283.0) rotate(-87.0)" d="M0 -2L0 -37.8" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(68.0 283.0) rotate(63.0)" d="M0 0C8.8 -11.8 8.8 -33.1 0 -47.2C-8.8 -33.1 -8.8 -11.8 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(68.0 283.0) rotate(63.0)" d="M0 -2L0 -37.8" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(61.9 269.0) rotate(-89.0)" d="M0 0C8.8 -10.7 8.8 -29.9 0 -42.7C-8.8 -29.9 -8.8 -10.7 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(61.9 269.0) rotate(-89.0)" d="M0 -2L0 -34.1" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(61.9 269.0) rotate(61.0)" d="M0 0C8.8 -10.7 8.8 -29.9 0 -42.7C-8.8 -29.9 -8.8 -10.7 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(61.9 269.0) rotate(61.0)" d="M0 -2L0 -34.1" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(55.1 255.0) rotate(-91.0)" d="M0 0C8.8 -9.5 8.8 -26.7 0 -38.1C-8.8 -26.7 -8.8 -9.5 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(55.1 255.0) rotate(-91.0)" d="M0 -2L0 -30.5" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(55.1 255.0) rotate(59.0)" d="M0 0C8.8 -9.5 8.8 -26.7 0 -38.1C-8.8 -26.7 -8.8 -9.5 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(55.1 255.0) rotate(59.0)" d="M0 -2L0 -30.5" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(47.7 241.0) rotate(-93.0)" d="M0 0C8.8 -8.4 8.8 -23.5 0 -33.6C-8.8 -23.5 -8.8 -8.4 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(47.7 241.0) rotate(-93.0)" d="M0 -2L0 -26.9" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(47.7 241.0) rotate(57.0)" d="M0 0C8.8 -8.4 8.8 -23.5 0 -33.6C-8.8 -23.5 -8.8 -8.4 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(47.7 241.0) rotate(57.0)" d="M0 -2L0 -26.9" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(39.7 227.0) rotate(-95.0)" d="M0 0C8.8 -7.3 8.8 -20.3 0 -29.0C-8.8 -20.3 -8.8 -7.3 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(39.7 227.0) rotate(-95.0)" d="M0 -2L0 -23.2" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(39.7 227.0) rotate(55.0)" d="M0 0C8.8 -7.3 8.8 -20.3 0 -29.0C-8.8 -20.3 -8.8 -7.3 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(39.7 227.0) rotate(55.0)" d="M0 -2L0 -23.2" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(31.1 213.0) rotate(-97.0)" d="M0 0C8.8 -6.1 8.8 -17.1 0 -24.5C-8.8 -17.1 -8.8 -6.1 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(31.1 213.0) rotate(-97.0)" d="M0 -2L0 -19.6" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(31.1 213.0) rotate(53.0)" d="M0 0C8.8 -6.1 8.8 -17.1 0 -24.5C-8.8 -17.1 -8.8 -6.1 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(31.1 213.0) rotate(53.0)" d="M0 -2L0 -19.6" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(21.9 199.0) rotate(-99.0)" d="M0 0C8.8 -5.0 8.8 -14.0 0 -19.9C-8.8 -14.0 -8.8 -5.0 0 0Z" fill="#4f7a53" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(21.9 199.0) rotate(-99.0)" d="M0 -2L0 -16.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(21.9 199.0) rotate(51.0)" d="M0 0C8.8 -5.0 8.8 -14.0 0 -19.9C-8.8 -14.0 -8.8 -5.0 0 0Z" fill="#6f9468" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(21.9 199.0) rotate(51.0)" d="M0 -2L0 -16.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+</g>
+<g class="p p3">
+<path d="M269 402Q258 308 191 232" fill="none" stroke="#7a9a5c" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M272 402Q267 284 233 187" fill="none" stroke="#2f5a3f" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M275 402Q275 270 275 162" fill="none" stroke="#7a9a5c" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M278 402Q282 289 311 197" fill="none" stroke="#2f5a3f" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M281 402Q291 314 353 242" fill="none" stroke="#7a9a5c" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M284 402Q298 336 389 282" fill="none" stroke="#2f5a3f" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M300 200q16-10 22 6M314 214q14 0 20 12" fill="none" stroke="#c8452a" stroke-width="2.4" stroke-linecap="round"/>
+</g>
+<g class="p p2"><path d="M180 402C176 330 186 250 180 150" fill="none" stroke="#1d2a21" stroke-width="3"/>
+<path transform="translate(180.0 370.0) rotate(62.0)" d="M0 0C13.2 -17.5 13.2 -49.0 0 -70.0C-13.2 -49.0 -13.2 -17.5 0 0Z" fill="#3f7048" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 370.0) rotate(62.0)" d="M0 -2L0 -56.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(180.0 338.0) rotate(-62.0)" d="M0 0C13.2 -16.2 13.2 -45.5 0 -65.0C-13.2 -45.5 -13.2 -16.2 0 0Z" fill="#2f5a3f" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 338.0) rotate(-62.0)" d="M0 -2L0 -52.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(180.0 306.0) rotate(62.0)" d="M0 0C13.2 -15.0 13.2 -42.0 0 -60.0C-13.2 -42.0 -13.2 -15.0 0 0Z" fill="#3f7048" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 306.0) rotate(62.0)" d="M0 -2L0 -48.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(180.0 274.0) rotate(-62.0)" d="M0 0C13.2 -13.8 13.2 -38.5 0 -55.0C-13.2 -38.5 -13.2 -13.8 0 0Z" fill="#2f5a3f" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 274.0) rotate(-62.0)" d="M0 -2L0 -44.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(180.0 242.0) rotate(62.0)" d="M0 0C13.2 -12.5 13.2 -35.0 0 -50.0C-13.2 -35.0 -13.2 -12.5 0 0Z" fill="#3f7048" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 242.0) rotate(62.0)" d="M0 -2L0 -40.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<path transform="translate(180.0 210.0) rotate(-62.0)" d="M0 0C8.8 -11.2 8.8 -31.5 0 -45.0C-8.8 -31.5 -8.8 -11.2 0 0Z" fill="#2f5a3f" stroke="#1d2a21" stroke-width="1.6" stroke-linejoin="round"/><path transform="translate(180.0 210.0) rotate(-62.0)" d="M0 -2L0 -36.0" stroke="#1d2a21" stroke-width="1" opacity=".55"/>
+<ellipse cx="180" cy="98" rx="30" ry="36" transform="rotate(0 180 132)" fill="#c8452a" stroke="#1d2a21" stroke-width="2"/>
+<ellipse cx="180" cy="98" rx="30" ry="36" transform="rotate(72 180 132)" fill="#c8452a" stroke="#1d2a21" stroke-width="2"/>
+<ellipse cx="180" cy="98" rx="30" ry="36" transform="rotate(144 180 132)" fill="#c8452a" stroke="#1d2a21" stroke-width="2"/>
+<ellipse cx="180" cy="98" rx="30" ry="36" transform="rotate(216 180 132)" fill="#c8452a" stroke="#1d2a21" stroke-width="2"/>
+<ellipse cx="180" cy="98" rx="30" ry="36" transform="rotate(288 180 132)" fill="#c8452a" stroke="#1d2a21" stroke-width="2"/>
+<circle cx="180" cy="132" r="14" fill="#1d2a21"/><circle cx="180" cy="132" r="7" fill="#7a9a5c"/>
+<circle cx="202.0" cy="132.0" r="2.2" fill="#1d2a21"/>
+<circle cx="197.8" cy="144.9" r="2.2" fill="#1d2a21"/>
+<circle cx="186.8" cy="152.9" r="2.2" fill="#1d2a21"/>
+<circle cx="173.2" cy="152.9" r="2.2" fill="#1d2a21"/>
+<circle cx="162.2" cy="144.9" r="2.2" fill="#1d2a21"/>
+<circle cx="158.0" cy="132.0" r="2.2" fill="#1d2a21"/>
+<circle cx="162.2" cy="119.1" r="2.2" fill="#1d2a21"/>
+<circle cx="173.2" cy="111.1" r="2.2" fill="#1d2a21"/>
+<circle cx="186.8" cy="111.1" r="2.2" fill="#1d2a21"/>
+<circle cx="197.8" cy="119.1" r="2.2" fill="#1d2a21"/>
+<path d="M180 330C214 316 232 290 236 250" fill="none" stroke="#1d2a21" stroke-width="2.4"/><ellipse cx="237" cy="238" rx="9" ry="14" fill="#7a9a5c" stroke="#1d2a21" stroke-width="2"/></g>
+</svg>
+   <div class="label"><b>Fernhill</b><span>Garden &amp; Grounds</span><em>Papaver rhoeas, Dryopteris, Panicum virgatum</em></div>
+  </div>
+ </div>
+</div>
+
+<section id="prices">
+ <div class="wrap">
+  <div class="sh">
+   <p class="eyebrow">Price list</p>
+   <h2>What the work costs.</h2>
+   <p>Starting prices for an ordinary suburban lot. We measure before we quote, and the quote is a number, not a range.</p>
+  </div>
+  <ul class="leaders">
+   <li><span class="n"><b>Lawn mowing and edging</b><small>Up to 5,000 sq ft, weekly or every two weeks. Clippings mulched in.</small></span><span class="p">$45 / visit</span></li>
+   <li><span class="n"><b>Spring cleanup</b><small>Leaves, stems, edges cut, beds cleared, debris taken away.</small></span><span class="p">$280</span></li>
+   <li><span class="n"><b>Autumn cleanup</b><small>Two leaf passes, beds cut back, gutters on the ground floor cleared.</small></span><span class="p">$320</span></li>
+   <li><span class="n"><b>Mulch, spread</b><small>Shredded bark, delivered and laid 3 inches deep.</small></span><span class="p">$85 / cu yd</span></li>
+   <li><span class="n"><b>Hedge and shrub pruning</b><small>By the hour, per person. Cuttings removed.</small></span><span class="p">$60 / hr</span></li>
+   <li><span class="n"><b>Aerate and overseed</b><small>Core aeration, seed, starter feed. Best done early autumn.</small></span><span class="p">$240</span></li>
+   <li><span class="n"><b>New planting bed, 100 sq ft</b><small>Edged, soil improved, plants and mulch included, drawn first.</small></span><span class="p">$650</span></li>
+   <li><span class="n"><b>Irrigation start-up or blow-out</b><small>Spring turn-on, or autumn winterising before the first hard frost.</small></span><span class="p">$95</span></li>
+  </ul>
+  <p class="fine">Sample prices to show how a list reads. Your own services and prices go here.</p>
+ </div>
+</section>
+
+<section id="year" class="alt">
+ <div class="wrap two">
+  <div>
+   <p class="eyebrow">Year calendar</p>
+   <h2 style="margin:.8rem 0 1.2rem">What gets done, and when.</h2>
+   <p class="lead">Most yard trouble comes from the right job at the wrong time. This is the order we work in, so you can tell if a job is due.</p>
+   <div class="wheel-wrap"><svg class="wheel" viewBox="0 0 340 340" role="img" aria-label="Year wheel: winter December to February, spring March to May, summer June to August, autumn September to November">
+<path d="M172.7 14.0A156 156 0 0 1 245.6 33.6L210.7 96.5A84 84 0 0 0 171.5 86.0Z" fill="#bccbc3" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="201.1" y="58.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">JAN</text>
+<path d="M250.3 36.3A156 156 0 0 1 303.7 89.7L242.0 126.7A84 84 0 0 0 213.3 98.0Z" fill="#bccbc3" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="254.9" y="89.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">FEB</text>
+<path d="M306.4 94.4A156 156 0 0 1 326.0 167.3L254.0 168.5A84 84 0 0 0 243.5 129.3Z" fill="#b4cc84" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="285.9" y="142.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">MAR</text>
+<path d="M326.0 172.7A156 156 0 0 1 306.4 245.6L243.5 210.7A84 84 0 0 0 254.0 171.5Z" fill="#b4cc84" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="285.9" y="205.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">APR</text>
+<path d="M303.7 250.3A156 156 0 0 1 250.3 303.7L213.3 242.0A84 84 0 0 0 242.0 213.3Z" fill="#b4cc84" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="254.9" y="258.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">MAY</text>
+<path d="M245.6 306.4A156 156 0 0 1 172.7 326.0L171.5 254.0A84 84 0 0 0 210.7 243.5Z" fill="#ecc65c" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="201.1" y="289.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">JUN</text>
+<path d="M167.3 326.0A156 156 0 0 1 94.4 306.4L129.3 243.5A84 84 0 0 0 168.5 254.0Z" fill="#ecc65c" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="138.9" y="289.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">JUL</text>
+<path d="M89.7 303.7A156 156 0 0 1 36.3 250.3L98.0 213.3A84 84 0 0 0 126.7 242.0Z" fill="#ecc65c" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="85.1" y="258.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">AUG</text>
+<path d="M33.6 245.6A156 156 0 0 1 14.0 172.7L86.0 171.5A84 84 0 0 0 96.5 210.7Z" fill="#e39a68" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="54.1" y="205.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">SEP</text>
+<path d="M14.0 167.3A156 156 0 0 1 33.6 94.4L96.5 129.3A84 84 0 0 0 86.0 168.5Z" fill="#e39a68" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="54.1" y="142.9" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">OCT</text>
+<path d="M36.3 89.7A156 156 0 0 1 89.7 36.3L126.7 98.0A84 84 0 0 0 98.0 126.7Z" fill="#e39a68" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="85.1" y="89.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">NOV</text>
+<path d="M94.4 33.6A156 156 0 0 1 167.3 14.0L168.5 86.0A84 84 0 0 0 129.3 96.5Z" fill="#bccbc3" stroke="#1d2a21" stroke-width="1.8"/>
+<text x="138.9" y="58.1" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12.5" letter-spacing="1" fill="#1d2a21">DEC</text>
+<text x="170" y="160" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="25" fill="#1d2a21">One year</text><text x="170" y="188" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="25" fill="#1d2a21">of yard</text></svg></div>
+  </div>
+  <div class="seasons">
+   <div class="s s-sp"><h3>Spring <small>Mar to May</small></h3><ul><li>Cleanup and bed edges as the ground thaws</li><li>First mow when grass reaches 3 inches</li><li>Pre-emergent on lawns, early April</li><li>Plant perennials and shrubs</li><li>Irrigation start-up</li></ul></div>
+   <div class="s s-su"><h3>Summer <small>Jun to Aug</small></h3><ul><li>Mow high, 3 to 3.5 inches, so roots stay cool</li><li>Water deeply once a week, not a little each day</li><li>Prune spring-flowering shrubs after they bloom</li><li>Weed and top up mulch</li></ul></div>
+   <div class="s s-au"><h3>Autumn <small>Sep to Nov</small></h3><ul><li>Aerate and overseed, early September</li><li>Leaf passes every two weeks</li><li>Divide perennials, plant bulbs</li><li>Irrigation blow-out before frost</li></ul></div>
+   <div class="s s-wi"><h3>Winter <small>Dec to Feb</small></h3><ul><li>Prune dormant trees on dry days</li><li>Check beds for frost heave</li><li>Plan next year's planting. We draw plans now at a quiet-season rate</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="plan">
+ <div class="wrap two">
+  <div class="planbox"><svg class="planviz" viewBox="0 0 600 430" role="img" aria-label="Top-down planting plan of a front yard, 60 by 39 feet, with a house at the top, a patio, a stepping-stone path, two mulch beds with six lettered plant types, and a shade tree.">
+<rect x="30" y="20" width="540" height="350" fill="#dbe3bd" stroke="#1d2a21" stroke-width="3"/>
+<pattern id="mu" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#b9a57a"/><path d="M0 8L8 0" stroke="#a08c62" stroke-width="1"/></pattern>
+<path d="M45 200C90 170 170 190 175 250C180 310 140 345 90 340C50 335 35 260 45 200Z" fill="url(#mu)" stroke="#1d2a21" stroke-width="2"/>
+<path d="M555 200C510 170 430 190 425 250C420 310 460 345 510 340C550 335 565 260 555 200Z" fill="url(#mu)" stroke="#1d2a21" stroke-width="2"/>
+<rect x="200" y="20" width="200" height="92" fill="#1f3d2b"/><text x="300" y="72" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="15" letter-spacing="3" fill="#f3ecd7">HOUSE</text>
+<rect x="230" y="112" width="140" height="46" fill="#cfc6ad" stroke="#1d2a21" stroke-width="2"/><path d="M230 127H370M230 142H370M265 112V158M300 112V158M335 112V158" stroke="#1d2a21" stroke-width="1" opacity=".5"/><text x="300" y="140" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12" letter-spacing="2" fill="#1d2a21" style="paint-order:stroke" stroke="#cfc6ad" stroke-width="3">PATIO</text>
+<rect x="275" y="176" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<rect x="291" y="206" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<rect x="275" y="236" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<rect x="291" y="266" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<rect x="275" y="296" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<rect x="291" y="326" width="34" height="18" rx="3" fill="#cfc6ad" stroke="#1d2a21" stroke-width="1.6"/>
+<text x="300" y="368" text-anchor="middle" font-size="1" fill="none">.</text>
+<circle cx="110" cy="88" r="44" fill="#4f7a53" stroke="#1d2a21" stroke-width="2.5"/><circle cx="110" cy="88" r="5" fill="#1d2a21"/><path d="M110 88L80 62M110 88L148 70M110 88L125 128M110 88L72 108" stroke="#1d2a21" stroke-width="1.2" opacity=".5"/><text x="110" y="146" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="#1d2a21">Shade tree</text>
+<circle cx="70" cy="225" r="16" fill="#7a9a5c" stroke="#1d2a21" stroke-width="1.8"/><text x="70" y="230" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">A</text>
+<circle cx="122" cy="212" r="14" fill="#e4a08a" stroke="#1d2a21" stroke-width="1.8"/><text x="122" y="217" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">B</text>
+<circle cx="98" cy="262" r="21" fill="#f7f2e2" stroke="#1d2a21" stroke-width="1.8"/><text x="98" y="267" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">C</text>
+<circle cx="152" cy="262" r="13" fill="#8fb0c8" stroke="#1d2a21" stroke-width="1.8"/><text x="152" y="267" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">D</text>
+<circle cx="68" cy="308" r="13" fill="#d98c8c" stroke="#1d2a21" stroke-width="1.8"/><text x="68" y="313" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">E</text>
+<circle cx="124" cy="308" r="17" fill="#2f5a3f" stroke="#1d2a21" stroke-width="1.8"/><text x="124" y="313" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#f3ecd7">F</text>
+<circle cx="530" cy="225" r="16" fill="#7a9a5c" stroke="#1d2a21" stroke-width="1.8"/><text x="530" y="230" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">A</text>
+<circle cx="478" cy="212" r="14" fill="#e4a08a" stroke="#1d2a21" stroke-width="1.8"/><text x="478" y="217" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">B</text>
+<circle cx="502" cy="262" r="21" fill="#f7f2e2" stroke="#1d2a21" stroke-width="1.8"/><text x="502" y="267" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">C</text>
+<circle cx="448" cy="262" r="13" fill="#8fb0c8" stroke="#1d2a21" stroke-width="1.8"/><text x="448" y="267" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">D</text>
+<circle cx="532" cy="308" r="13" fill="#d98c8c" stroke="#1d2a21" stroke-width="1.8"/><text x="532" y="313" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#1d2a21">E</text>
+<circle cx="476" cy="308" r="17" fill="#2f5a3f" stroke="#1d2a21" stroke-width="1.8"/><text x="476" y="313" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="14" fill="#f3ecd7">F</text>
+<text x="300" y="262" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="12" letter-spacing="2" fill="#1d2a21" opacity="0"></text>
+<path d="M30 396H570M30 390v12M570 390v12" stroke="#1d2a21" stroke-width="1.4"/><text x="300" y="418" text-anchor="middle" font-family="Source Sans 3,sans-serif" font-weight="600" font-size="13" letter-spacing="2" fill="#1d2a21">60 FT, FRONT YARD. SAMPLE PLAN</text>
+</svg></div>
+  <div>
+   <p class="eyebrow">Planting plan</p>
+   <h2 style="margin:.8rem 0 1.2rem">Drawn before it is dug.</h2>
+   <p class="lead">Every new bed starts as a plan like this one: what goes where, how big it grows and when it flowers. This sample is a sunny front yard, zone 6.</p>
+   <ol class="key">
+    <li><i class="sw" style="background:#7a9a5c">A</i><span><b>Switchgrass</b> <em>Panicum virgatum</em>. 4 ft, gold in autumn</span></li>
+    <li><i class="sw" style="background:#e4a08a">B</i><span><b>Purple coneflower</b> <em>Echinacea purpurea</em>. Midsummer, bees</span></li>
+    <li><i class="sw" style="background:#f7f2e2">C</i><span><b>Panicle hydrangea</b> <em>Hydrangea paniculata</em>. White, late summer</span></li>
+    <li><i class="sw" style="background:#8fb0c8">D</i><span><b>Catmint</b> <em>Nepeta</em>. Low, blooms twice</span></li>
+    <li><i class="sw" style="background:#d98c8c">E</i><span><b>Stonecrop</b> <em>Sedum</em>. Late colour, no watering</span></li>
+    <li><i class="sw" style="background:#2f5a3f;color:#f3ecd7">F</i><span><b>Boxwood</b> <em>Buxus</em>. Evergreen shape through winter</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section id="plans" class="alt">
+ <div class="wrap">
+  <div class="sh">
+   <p class="eyebrow">Yearly care</p>
+   <h2>Three ways to keep it.</h2>
+   <p>Pay monthly, cancel with 30 days' notice. Each plan includes everything in the one before it.</p>
+  </div>
+  <div class="tw" tabindex="0" role="region" aria-label="Yearly care plans, scrollable"><table class="cmp">
+   <caption class="sr">Yearly care plans compared</caption>
+   <thead><tr><th scope="col"><span class="sr">Included</span></th><th scope="col">Lawn<b>$68 a month</b></th><th scope="col">Lawn and beds<b>$115 a month</b></th><th scope="col">Everything<b>$178 a month</b></th></tr></thead>
+   <tbody>
+    <tr><th scope="row">Mowing and edging, Apr to Nov</th><td>Weekly</td><td>Weekly</td><td>Weekly</td></tr>
+    <tr><th scope="row">Spring and autumn cleanup</th><td>Not included</td><td>Both</td><td>Both</td></tr>
+    <tr><th scope="row">Weeding and mulch top-up</th><td>Not included</td><td>Monthly, Apr to Oct</td><td>Monthly, Apr to Oct</td></tr>
+    <tr><th scope="row">Aerate and overseed</th><td>Not included</td><td>Not included</td><td>Each September</td></tr>
+    <tr><th scope="row">Hedge and shrub pruning</th><td>Not included</td><td>Not included</td><td>Twice a year</td></tr>
+    <tr><th scope="row">Irrigation start-up and blow-out</th><td>Not included</td><td>Not included</td><td>Both</td></tr>
+   </tbody>
+  </table></div>
+  <p class="fine">Sample plans and prices. Yours go here.</p>
+ </div>
+</section>
+
+<section id="area">
+ <div class="wrap two">
+  <div>
+   <p class="eyebrow">Where we work</p>
+   <h2 style="margin:.8rem 0 1rem">Inside 20 miles.</h2>
+   <p class="lead">Name your towns and neighbourhoods here. Beyond the line we take jobs of one day or more, with a travel charge on the quote.</p>
+  </div>
+  <dl class="hours">
+   <div><dt>Crew on site</dt><dd>Mon to Sat, 7:30 to 17:00</dd></div>
+   <div><dt>Phone and text</dt><dd>Mon to Fri, 8:00 to 17:00</dd></div>
+   <div><dt>Rain</dt><dd>We shift your day by text the evening before</dd></div>
+   <div><dt>Winter</dt><dd>Reduced schedule: planning, pruning and plans</dd></div>
+  </dl>
+ </div>
+</section>
+
+<section id="faq" class="alt">
+ <div class="wrap two">
+  <div><p class="eyebrow">Questions</p><h2 style="margin-top:.8rem">Before you book.</h2></div>
+  <div class="faq">
+   <details><summary>Do I need to be home?</summary><p>No. Leave side gates unlocked and tell us about dogs. We text a photo when we finish each visit.</p></details>
+   <details><summary>Do you bring your own equipment and water?</summary><p>Mowers, trimmers, blowers and hand tools, yes. For new plantings we use your outdoor tap, and we tell you the evening before.</p></details>
+   <details><summary>Is it safe for pets and children after a treatment?</summary><p>Mowing, mulch and planting need no wait. For any lawn product, we post the label wait time on the door and follow it, usually until the lawn is dry.</p></details>
+   <details><summary>When do you start in spring?</summary><p>As soon as the ground is no longer frozen and the lawn is not squelching, often mid-March. We never mow wet grass, it tears the turf.</p></details>
+   <details><summary>Do you take the green waste away?</summary><p>Yes, included in cleanups and in the plans. For big tree work, we quote the haul-off separately.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="cta on-dark" id="book">
+ <div class="wrap">
+  <p class="eyebrow">Get a quote</p>
+  <h2>Send us a photo of the yard.</h2>
+  <p class="lede">Text one or two photos and the address. We reply the same working day with a measured price, or ask to come and look.</p>
+  <div class="acts">
+   <a class="btn" href="tel:+15550128">Call 555-0128</a>
+   <a class="btn line" href="sms:+15550128?&body=Photo%20of%20my%20yard%20attached.%20Address%3A%20">Text a photo</a>
+   <a class="btn line" href="https://wa.me/15550128">WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <b>Fernhill Garden &amp; Grounds</b>
+  <p>Insured. Pesticide applicator licence number goes here.</p>
+  <p class="note">Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</p>
+ </div>
+</footer>
+<nav class="dock" aria-label="Contact"><a href="tel:+15550128">Call</a><a href="#book">Get a quote</a></nav>
+</body>
+</html>

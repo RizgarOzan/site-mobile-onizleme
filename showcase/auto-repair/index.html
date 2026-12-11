@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlow &amp; Reyes Auto | Independent repair, estimate before the wrench</title>
+<meta name="description" content="Independent two-bay auto repair. Price list with times, a plain explanation of every warning light, and a written estimate you approve before any work starts. Call or text to book.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#111312">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+@font-face{font-family:"Bricolage Grotesque";src:url(fonts/bricolage-grotesque-latin-ext-opsz-normal.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF}
+@font-face{font-family:"Martian Mono";src:url(fonts/martian-mono-latin-standard-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC}
+@font-face{font-family:"Martian Mono";src:url(fonts/martian-mono-latin-ext-standard-normal.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF}
+:root{
+ --bg:#111312;--bg-2:#181b19;--bg-3:#1f2321;--line:#303632;--text:#ece6d6;--mut:#aca998;
+ --amber:#ffb21a;--amber-ink:#1a1204;--ok:#62d08a;--bad:#ff7a63;
+ --f-d:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+ --f-m:"Martian Mono",ui-monospace,Menlo,Consolas,monospace;
+ /* scale 1.25 */
+ --t-1:.78rem;--t0:1rem;--t1:1.25rem;--t2:1.56rem;--t3:1.95rem;--t4:2.44rem;--t5:3.05rem;
+ --pad:clamp(1.1rem,4vw,3rem);--ease:cubic-bezier(.2,.8,.2,1)
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 var(--t0)/1.6 var(--f-d);padding-bottom:72px;
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-position:-1px -1px;background-attachment:local}
+body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.965;z-index:-1}
+svg{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--amber);color:var(--amber-ink);padding:.8rem 1rem;z-index:99}.skip:focus{left:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.m{font-family:var(--f-m);font-size:var(--t-1);letter-spacing:.04em;text-transform:uppercase}
+.mut{color:var(--mut)}
+h1,h2,h3{font-family:var(--f-d);font-weight:700;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:clamp(2.2rem,6.4vw,3.8rem)}
+.top{border-bottom:1px solid var(--line);background:rgba(17,19,18,.92);position:sticky;top:0;z-index:30;backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px}
+.mark{display:flex;align-items:baseline;gap:.5rem;text-decoration:none;min-height:44px;align-items:center}
+.mark b{font-weight:800;font-size:1.35rem;letter-spacing:-.03em}
+.mark i{font:500 var(--t-1)/1 var(--f-m);font-style:normal;color:var(--amber);border:1px solid var(--amber);padding:.25rem .4rem;display:none}
+.nav{display:none;gap:1.4rem}.nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;color:var(--mut)}.nav a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.65rem 1.2rem;background:var(--amber);color:var(--amber-ink);font:700 .95rem/1.1 var(--f-d);letter-spacing:.01em;text-decoration:none;border:2px solid var(--amber);transition:background .18s var(--ease),color .18s var(--ease)}
+.btn:hover{background:transparent;color:var(--amber)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line)}.btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+.btn svg{width:18px;height:18px}
+
+.hero{padding:clamp(2rem,6vw,4.5rem) 0 clamp(2.5rem,6vw,4.5rem)}
+.hero-grid{display:grid;gap:2.4rem}
+.hero h1{font-size:clamp(2.9rem,10.5vw,4.9rem);margin:1rem 0 1.2rem;font-weight:800;letter-spacing:-.04em;line-height:.95}
+.hero h1 span{color:var(--amber)}
+.lede{font-size:var(--t1);max-width:30ch;color:var(--text);line-height:1.4}
+.acts{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero .facts{margin-top:2rem;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 1.6rem;border-top:1px solid var(--line);padding-top:1rem}
+.facts dt{color:var(--mut)}.facts dd{font:700 1.5rem/1.1 var(--f-d);margin-top:.15rem}
+.gauge-wrap{position:relative;max-width:460px;width:100%;margin:0 auto}
+.gauge{width:100%;height:auto}
+.needle{transform-origin:200px 200px;transform:rotate(-80deg);animation:sweep 1.6s .3s var(--ease) both}
+@keyframes sweep{0%{transform:rotate(-120deg)}45%{transform:rotate(60deg)}100%{transform:rotate(-80deg)}}
+.ro{margin-top:1rem;background:var(--bg-2);border:1px solid var(--line);border-left:4px solid var(--amber);padding:1rem 1.1rem;font:400 var(--t-1)/1.7 var(--f-m)}
+.ro header{display:flex;justify-content:space-between;gap:1rem;color:var(--amber);text-transform:uppercase;letter-spacing:.06em;margin-bottom:.4rem}
+.ro p{display:grid;grid-template-columns:7.5rem 1fr;gap:.5rem}.ro p b{font-weight:500;color:var(--mut);text-transform:uppercase}
+.ro .sig{margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);color:var(--ok)}
+
+section{padding:clamp(3rem,8vw,5.5rem) 0;border-top:1px solid var(--line)}
+.sh{display:grid;gap:.9rem;margin-bottom:2rem}.sh p{max-width:54ch;color:var(--mut);font-size:1.08rem}
+.num{color:var(--amber)}
+table{border-collapse:collapse;width:100%}
+.menu th,.menu td{padding:.85rem .6rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:baseline}
+.menu thead th{font:500 var(--t-1)/1 var(--f-m);text-transform:uppercase;letter-spacing:.06em;color:var(--mut);padding-bottom:.6rem;border-bottom:2px solid var(--amber)}
+.menu td:first-child{font-weight:600;font-size:1.12rem;line-height:1.25}
+.menu td:first-child small{display:block;color:var(--mut);font:400 .88rem/1.4 var(--f-d);margin-top:.2rem;font-weight:400}
+.menu td.t{font:400 var(--t-1)/1.3 var(--f-m);color:var(--mut);white-space:nowrap}
+.menu td.p{font:600 1rem/1 var(--f-m);text-align:right;white-space:nowrap;color:var(--amber)}
+.menu td.p small{display:block;font:400 .68rem/1.3 var(--f-m);color:var(--mut);margin-bottom:.2rem}
+.fine{font-size:.88rem;color:var(--mut);margin-top:1rem;max-width:70ch}
+.two{display:grid;gap:2rem}
+.insp{border:1px solid var(--line);background:var(--bg-2)}
+.insp .r{display:grid;grid-template-columns:1.2fr 1.2fr auto;gap:.8rem;padding:.8rem 1rem;border-bottom:1px solid var(--line);align-items:center}
+.insp .r:last-child{border:0}.insp .h{color:var(--mut);background:var(--bg-3)}
+.s{font:600 .72rem/1 var(--f-m);font-style:normal;text-transform:uppercase;letter-spacing:.05em;padding:.4rem .55rem;border:1px solid currentColor;display:inline-flex;align-items:center;gap:.4rem;white-space:nowrap}
+.s::before{content:"";width:.55rem;height:.55rem;background:currentColor}
+.s.ok{color:var(--ok)}.s.soon{color:var(--amber)}.s.now{color:var(--bad)}.s.now::before{border-radius:50%}.s.soon::before{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.lights{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.lights li{display:grid;grid-template-columns:3.2rem 1fr;gap:.4rem 1rem;padding:1.1rem 0;border-bottom:1px solid var(--line);align-items:start}
+.lights svg{width:3.2rem;height:3.2rem;fill:none;stroke:var(--amber);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;grid-row:span 2}
+.lights b{font-size:1.25rem;font-weight:700;letter-spacing:-.01em}
+.lights p{color:var(--mut);margin-top:.15rem;max-width:46ch}
+.lights .s{grid-column:2;justify-self:start}
+.spec{display:grid;border-top:1px solid var(--line)}
+.spec div{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--line)}
+.spec dt{font:500 var(--t-1)/1.6 var(--f-m);text-transform:uppercase;color:var(--mut);letter-spacing:.04em}
+.faq{display:grid;gap:0;max-width:820px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;min-height:56px;padding:1rem 3rem 1rem 0;font:600 1.2rem/1.25 var(--f-d);position:relative;display:flex;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:.4rem;width:14px;height:14px;border-right:2px solid var(--amber);border-bottom:2px solid var(--amber);transform:rotate(45deg);transition:transform .2s var(--ease)}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq p{padding:0 0 1.2rem;color:var(--mut);max-width:62ch}
+.cta{background:var(--amber);color:var(--amber-ink);border-top:0}
+.cta .num{color:var(--amber-ink)}.cta .lede{color:var(--amber-ink)}
+.cta .btn{background:var(--amber-ink);color:var(--amber);border-color:var(--amber-ink)}
+.cta .btn:hover{background:transparent;color:var(--amber-ink)}
+.cta .btn.ghost{background:transparent;color:var(--amber-ink)}
+.cta :focus-visible{outline-color:var(--amber-ink)}
+footer{padding:2rem 0 2.4rem;border-top:1px solid var(--line)}
+footer b{font-size:1.4rem;letter-spacing:-.02em;display:block;margin-bottom:.3rem}
+footer .note{margin-top:1rem;font-size:.85rem;color:var(--mut)}
+.dock{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr 1.3fr;background:var(--bg-2);border-top:1px solid var(--line);z-index:20}
+.dock a{display:flex;align-items:center;justify-content:center;min-height:56px;text-decoration:none;font:700 1rem/1 var(--f-d);border-right:1px solid var(--line)}
+.dock a:last-child{background:var(--amber);color:var(--amber-ink);border:0}
+@media(min-width:620px){.mark i{display:inline}.insp .r{grid-template-columns:1.4fr 1.4fr 7rem}.lights li{grid-template-columns:3.2rem 1fr auto;align-items:center}.lights svg{grid-row:auto}.lights .s{grid-column:auto;justify-self:end}}
+@media(min-width:900px){
+ .nav{display:flex}.hero-grid{grid-template-columns:1.1fr .9fr;align-items:center}.two{grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+ .lights{grid-template-columns:1fr 1fr;column-gap:3rem}
+ .dock{display:none}body{padding-bottom:0}
+}
+@media(max-width:420px){.hero .facts{grid-template-columns:1fr 1fr 1fr;gap:0 .8rem}.facts dd{font-size:1.1rem}.insp .r{grid-template-columns:1fr auto;}.insp .r .m{grid-column:1;grid-row:2;color:var(--mut)}.insp .h span:nth-child(2){display:none}.insp .r .s{grid-row:1/3;grid-column:2}.ro p{grid-template-columns:5.8rem 1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+ <div class="wrap">
+  <a class="mark" href="#top" aria-label="Marlow and Reyes Auto, home"><b>Marlow &amp; Reyes</b><i>AUTO</i></a>
+  <nav class="nav" aria-label="Sections"><a href="#menu">Prices</a><a href="#inspect">Inspection</a><a href="#lights">Warning lights</a><a href="#terms">Terms</a><a href="#faq">Questions</a></nav>
+  <a class="btn" href="tel:+15550177">Call 555-0177</a>
+ </div>
+</header>
+<main id="main">
+<div class="hero" id="top">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="m mut">Independent repair &nbsp;/&nbsp; Two bays &nbsp;/&nbsp; All makes</p>
+   <h1>Hear the noise.<br>See the <span>price</span><br>first.</h1>
+   <p class="lede">You get a written estimate with photos before a wrench turns. Nothing goes on the bill that you did not say yes to.</p>
+   <div class="acts">
+    <a class="btn" href="tel:+15550177">Book a diagnosis</a>
+    <a class="btn ghost" href="sms:+15550177?&body=Car%2C%20year%20and%20the%20problem%3A%20">Text the problem</a>
+   </div>
+   <dl class="facts m">
+    <div><dt>Diagnosis</dt><dd>$95</dd></div>
+    <div><dt>Warranty</dt><dd>24 mo / 24k mi</dd></div>
+    <div><dt>Old parts</dt><dd>You keep them</dd></div>
+   </dl>
+  </div>
+  <div>
+   <div class="gauge-wrap"><svg class="gauge" viewBox="0 0 400 330" role="img" aria-label="Gauge showing front brake pad thickness of 2 millimetres, in the red replace-now zone">
+<circle cx="200" cy="200" r="190" fill="#0c0e0d" stroke="#2e332f" stroke-width="3"/><circle cx="200" cy="200" r="178" fill="none" stroke="#1d211f" stroke-width="2"/>
+<path d="M70.1 275.0A150 150 0 0 1 70.1 125.0" fill="none" stroke="#ff6a52" stroke-width="12"/>
+<path d="M70.1 125.0A150 150 0 0 1 148.7 59.0" fill="none" stroke="#ffb21a" stroke-width="12"/>
+<path d="M148.7 59.0A150 150 0 0 1 329.9 275.0" fill="none" stroke="#62d08a" stroke-width="12"/>
+<line x1="84.0" y1="267.0" x2="92.6" y2="262.0" stroke="#a8a595" stroke-width="2.5"/>
+<text x="108.2" y="259.0" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">0</text>
+<line x1="70.3" y1="247.2" x2="77.8" y2="244.5" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="68.0" y1="223.3" x2="77.9" y2="221.5" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="62.0" y1="200.0" x2="70.0" y2="200.0" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="68.0" y1="176.7" x2="77.9" y2="178.5" stroke="#a8a595" stroke-width="2.5"/>
+<text x="95.6" y="187.6" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">2</text>
+<line x1="70.3" y1="152.8" x2="77.8" y2="155.5" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="84.0" y1="133.0" x2="92.6" y2="138.0" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="94.3" y1="111.3" x2="100.4" y2="116.4" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="113.9" y1="97.4" x2="120.3" y2="105.0" stroke="#a8a595" stroke-width="2.5"/>
+<text x="131.9" y="124.8" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">4</text>
+<line x1="131.0" y1="80.5" x2="135.0" y2="87.4" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="154.2" y1="74.1" x2="157.6" y2="83.5" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="176.0" y1="64.1" x2="177.4" y2="72.0" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="200.0" y1="66.0" x2="200.0" y2="76.0" stroke="#a8a595" stroke-width="2.5"/>
+<text x="200.0" y="100.0" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">6</text>
+<line x1="224.0" y1="64.1" x2="222.6" y2="72.0" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="245.8" y1="74.1" x2="242.4" y2="83.5" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="269.0" y1="80.5" x2="265.0" y2="87.4" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="286.1" y1="97.4" x2="279.7" y2="105.0" stroke="#a8a595" stroke-width="2.5"/>
+<text x="268.1" y="124.8" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">8</text>
+<line x1="305.7" y1="111.3" x2="299.6" y2="116.4" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="316.0" y1="133.0" x2="307.4" y2="138.0" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="329.7" y1="152.8" x2="322.2" y2="155.5" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="332.0" y1="176.7" x2="322.1" y2="178.5" stroke="#a8a595" stroke-width="2.5"/>
+<text x="304.4" y="187.6" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">10</text>
+<line x1="338.0" y1="200.0" x2="330.0" y2="200.0" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="332.0" y1="223.3" x2="322.1" y2="221.5" stroke="#a8a595" stroke-width="2.5"/>
+<line x1="329.7" y1="247.2" x2="322.2" y2="244.5" stroke="#a8a595" stroke-width="1.2"/>
+<line x1="316.0" y1="267.0" x2="307.4" y2="262.0" stroke="#a8a595" stroke-width="2.5"/>
+<text x="291.8" y="259.0" text-anchor="middle" font-family="Martian Mono,monospace" font-size="16" fill="#ece6d6">12</text>
+<text x="200" y="262" text-anchor="middle" font-family="Martian Mono,monospace" font-size="11" letter-spacing="2" fill="#a8a595">FRONT PAD, MM</text>
+<text x="200" y="300" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="40" fill="#ffb21a">2.0 mm</text>
+<g class="needle"><path d="M196 205L200 52L204 205Z" fill="#ffb21a"/><circle cx="200" cy="200" r="13" fill="#1d211f" stroke="#ffb21a" stroke-width="4"/></g></svg></div>
+   <div class="ro" role="group" aria-label="Example repair order">
+    <header><span>Repair order 10482 (sample)</span><span>Approved</span></header>
+    <p><b>You said</b><span>Squeal when braking, worse cold</span></p>
+    <p><b>We found</b><span>Front pads at 2 mm. Rotors in spec.</span></p>
+    <p><b>Quote</b><span>$189 parts and labour, 1.5 hrs</span></p>
+    <p class="sig"><b>Work began</b><span>After your text reply, not before</span></p>
+   </div>
+  </div>
+ </div>
+</div>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sh">
+   <p class="m num">01 / Price list</p>
+   <h2>What common jobs cost.</h2>
+   <p>These are starting prices for a typical car, parts and labour included, with the time it takes. Your estimate is for your car, written before we start.</p>
+  </div>
+  <table class="menu">
+   <thead><tr><th scope="col">Service</th><th scope="col">Time</th><th scope="col" style="text-align:right">From</th></tr></thead>
+   <tbody>
+    <tr><td>Oil and filter, full synthetic<small>Up to 5 quarts, fluid top-off and a tyre pressure check</small></td><td class="t">45 min</td><td class="p">$79</td></tr>
+    <tr><td>Front brake pads and rotor check<small>Pads, hardware and bedding in. Rotors resurfaced or replaced at extra cost</small></td><td class="t">1.5 hrs</td><td class="p">$189</td></tr>
+    <tr><td>Tyre rotation and balance<small>Four wheels, torqued to spec</small></td><td class="t">40 min</td><td class="p">$59</td></tr>
+    <tr><td>Battery test and replacement<small>Test is free. Battery priced by size, installed and registered</small></td><td class="t">30 min</td><td class="p">$169</td></tr>
+    <tr><td>Check-engine diagnosis<small>Scan, then a test of the actual fault. The $95 comes off the repair</small></td><td class="t">1 hr</td><td class="p"><small>Fee</small>$95</td></tr>
+    <tr><td>A/C evacuate and recharge<small>With leak check and UV dye</small></td><td class="t">1.5 hrs</td><td class="p">$169</td></tr>
+    <tr><td>Wheel alignment<small>Four-wheel, printout of before and after</small></td><td class="t">1 hr</td><td class="p">$119</td></tr>
+    <tr><td>Timing belt and water pump<small>Most 4-cylinder engines. Price depends on engine</small></td><td class="t">4 to 6 hrs</td><td class="p">$740</td></tr>
+    <tr><td>Pre-purchase inspection<small>Before you buy a used car. Written report with photos</small></td><td class="t">1.5 hrs</td><td class="p">$129</td></tr>
+   </tbody>
+  </table>
+  <p class="fine">Sample prices to show how a list reads. Your own services, times and prices go here.</p>
+ </div>
+</section>
+
+<section id="inspect">
+ <div class="wrap two">
+  <div class="sh">
+   <p class="m num">02 / Inspection</p>
+   <h2>Inspect first. You decide.</h2>
+   <p>Every car gets a walk-round. We text you a photo of anything we mark Soon or Now, with the measurement. The rest stays on the report, not on the invoice.</p>
+  </div>
+  <div class="insp" role="table" aria-label="Sample inspection report">
+   <div class="r h m" role="row"><span role="columnheader">Item</span><span role="columnheader">Reading</span><span role="columnheader">Status</span></div>
+   <div class="r" role="row"><span role="cell">Tyres, all four</span><span role="cell" class="m">6/32 in</span><span role="cell"><em class="s ok">OK</em></span></div>
+   <div class="r" role="row"><span role="cell">Battery</span><span role="cell" class="m">12.5 V, 610 CCA</span><span role="cell"><em class="s ok">OK</em></span></div>
+   <div class="r" role="row"><span role="cell">Coolant</span><span role="cell" class="m">Good to -34 F</span><span role="cell"><em class="s ok">OK</em></span></div>
+   <div class="r" role="row"><span role="cell">Wiper blades</span><span role="cell" class="m">Streaking</span><span role="cell"><em class="s soon">Soon</em></span></div>
+   <div class="r" role="row"><span role="cell">Cabin air filter</span><span role="cell" class="m">Dirty</span><span role="cell"><em class="s soon">Soon</em></span></div>
+   <div class="r" role="row"><span role="cell">Rear brake pads</span><span role="cell" class="m">2 mm left</span><span role="cell"><em class="s now">Now</em></span></div>
+  </div>
+ </div>
+</section>
+
+<section id="lights">
+ <div class="wrap">
+  <div class="sh">
+   <p class="m num">03 / Warning lights</p>
+   <h2>The light is on. Can you drive?</h2>
+   <p>The short version of what six common lights mean. Not a diagnosis, but enough to know whether to pull over or book for Thursday.</p>
+  </div>
+  <ul class="lights">
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 24h24v13H6zM30 28l11-9h5M16 24v-5h8v5"/><path d="M40 30c-2 3-3 4.2-3 5.5a3 3 0 006 0c0-1.3-1-2.500-3-5.500z"/></svg><div><b>Oil pressure</b><p>Pressure has dropped. The engine can seize within minutes.</p></div><em class="s now">Stop now</em></li>
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 15h38v24H5zM12 15v-4h8v4M30 15v-4h8v4M13 27h8M33 23v8M29 27h8"/></svg><div><b>Battery or charging</b><p>The alternator or belt may be failing. It may run for a while, then not restart.</p></div><em class="s soon">Drive to us</em></li>
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h8l3-4h10l3 4h6v8h4v10H38v4H14l-6-6zM14 22h20"/></svg><div><b>Check engine, steady</b><p>A fault is stored. Book this week. If it flashes, ease off and stop: a misfire can wreck the catalytic converter.</p></div><em class="s soon">This week</em></li>
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="10"/><path d="M24 18v7M24 29v1M10 12a18 18 0 000 24M38 12a18 18 0 010 24"/></svg><div><b>Brake system</b><p>Could be the parking brake, or low fluid. If the pedal feels soft, do not drive.</p></div><em class="s now">Check first</em></li>
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M20 8h8M24 8v22M24 30a7 7 0 100 .1M6 18c4-3 6 3 10 0s6 3 10 0M6 26c4-3 6 3 10 0"/></svg><div><b>Coolant temperature</b><p>The engine is overheating. Pull over, switch it off, let it cool before opening anything.</p></div><em class="s now">Stop now</em></li>
+   <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 36c-4-5-6-10-6-14 0-9 8-14 18-14s18 5 18 14c0 4-2 9-6 14l-4-4H16zM24 17v9M24 30v1"/></svg><div><b>Tyre pressure</b><p>One tyre is low. Check pressures at the next fuel stop and refill to the door-jamb number.</p></div><em class="s ok">Safe, today</em></li>
+  </ul>
+ </div>
+</section>
+
+<section id="terms">
+ <div class="wrap two">
+  <div>
+   <p class="m num">04 / Terms</p>
+   <h2 style="margin:.9rem 0 1.4rem">What we promise.</h2>
+   <dl class="spec">
+    <div><dt>Estimate</dt><dd>Written, by text or email, with photos</dd></div>
+    <div><dt>Approval</dt><dd>Nothing starts until you reply yes</dd></div>
+    <div><dt>Extra work found</dt><dd>We stop and ask. We do not add it</dd></div>
+    <div><dt>Warranty</dt><dd>24 months or 24,000 miles, parts and labour</dd></div>
+    <div><dt>Old parts</dt><dd>Returned on request</dd></div>
+    <div><dt>Payment</dt><dd>Card or cash, paid when you collect</dd></div>
+    <div><dt>Getting home</dt><dd>Shuttle within 5 miles, key drop box after hours</dd></div>
+   </dl>
+  </div>
+  <div class="hrs">
+   <p class="m num">Hours and place</p>
+   <dl class="spec" style="margin-top:1.2rem">
+    <div><dt>Mon to Fri</dt><dd>7:30 to 18:00</dd></div>
+    <div><dt>Saturday</dt><dd>8:00 to 14:00</dd></div>
+    <div><dt>Sunday</dt><dd>Closed</dd></div>
+    <div><dt>Where</dt><dd>Your street address goes here, with parking notes</dd></div>
+    <div><dt>Makes</dt><dd>Domestic, Asian and European, petrol and hybrid</dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <div class="sh"><p class="m num">05 / Questions</p><h2>Asked often.</h2></div>
+  <div class="faq">
+   <details><summary>Do you charge to look at it?</summary><p>For a noise or a feeling, a 20-minute look is free. For a warning light that needs equipment, the diagnosis is $95, and we take that off the repair if you go ahead.</p></details>
+   <details><summary>Will you call me with a list of things to fix?</summary><p>We text you, not call, so you have it in writing. The list is sorted into Now, Soon and OK, and only Now matters this visit.</p></details>
+   <details><summary>Can I bring my own parts?</summary><p>Yes for most jobs, but we cannot warranty the part. The labour warranty still applies when the part is a recognised brand.</p></details>
+   <details><summary>Do you do dealer-only services?</summary><p>For most makes, yes: scheduled service, brakes, suspension, cooling and electrical. Software updates tied to the manufacturer's server we send to the dealer, and we say so up front.</p></details>
+   <details><summary>How soon can you take my car?</summary><p>Most weekday jobs go in within two days. A car that will not start or a brake issue goes to the front of the line.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="book">
+ <div class="wrap">
+  <p class="m num">Book</p>
+  <h2 style="margin:.9rem 0 1rem">Tell us what it does.</h2>
+  <p class="lede">Text the make, year and the noise or light. We reply with the earliest slot and what the first look will cost.</p>
+  <div class="acts">
+   <a class="btn" href="tel:+15550177">Call 555-0177</a>
+   <a class="btn ghost" href="sms:+15550177?&body=Car%2C%20year%20and%20the%20problem%3A%20">Text us</a>
+   <a class="btn ghost" href="https://wa.me/15550177">WhatsApp</a>
+  </div>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <b>Marlow &amp; Reyes Auto</b>
+  <p class="m mut">Certified technicians and licence numbers go here.</p>
+  <p class="note">Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</p>
+ </div>
+</footer>
+<nav class="dock" aria-label="Contact"><a href="tel:+15550177">Call</a><a href="sms:+15550177">Text</a><a href="#book">Book</a></nav>
+</body>
+</html>

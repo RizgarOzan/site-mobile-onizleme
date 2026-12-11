@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ohmstead Electric | Domestic electricians, tested and certified</title>
+<meta name="description" content="Ohmstead Electric: fault finding, consumer unit upgrades, EV chargers, rewires and safety reports for homes. Every job tested and certified.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14171A">
+<style>
+@font-face{font-family:"Tektur";src:url(fonts/Tektur-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Tektur";src:url(fonts/Tektur-Medium.ttf) format("truetype");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/InstrumentSans-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(fonts/InstrumentSans-Bold.ttf) format("truetype");font-weight:600 700;font-display:swap}
+:root{
+  --bg:#14171A; --panel:#1D2227; --panel-2:#262C32; --line:#3A424A;
+  --tx:#ECEBE4; --mute:#A9B1B5;
+  --tape:#EDE6D0; --tape-ink:#16191C;
+  --yel:#FFD21F; --yel-ink:#1A1600; --red:#FF6A5C;
+  --f-d:"Tektur","Arial Narrow",sans-serif; --f-b:"Instrument Sans",system-ui,sans-serif;
+  --s-1:.82rem; --s0:1rem; --s1:1.25rem; --s2:1.56rem; --s3:1.95rem; --s4:2.44rem; --s5:3.05rem;
+  --gut:clamp(20px,5vw,80px); --ease:cubic-bezier(.3,.8,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 var(--s0)/1.6 var(--f-b);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--yel);color:var(--yel-ink);padding:12px 16px;z-index:99;font-weight:700}
+.skip:focus{left:8px}
+.wrap{padding-left:var(--gut);padding-right:var(--gut);max-width:1360px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-d);font-weight:500;line-height:1.02;margin:0;letter-spacing:-.01em}
+.tape{display:inline-block;background:var(--tape);color:var(--tape-ink);font:500 var(--s-1)/1 var(--f-d);letter-spacing:.14em;text-transform:uppercase;padding:7px 10px 6px;border-radius:2px}
+.mute{color:var(--mute)}
+
+/* header */
+.licbar{border-bottom:1px solid var(--line);font-size:var(--s-1)}
+.licbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px}
+.licbar a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--yel);text-decoration:none}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{white-space:nowrap;min-height:44px;font-family:var(--f-d);font-weight:500;font-size:clamp(1.2rem,5vw,1.55rem);text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:-.01em}
+.brand svg{width:34px;height:34px;flex:none}
+nav a{display:none}
+@media(min-width:860px){nav{display:flex;gap:4px}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:.92rem;color:var(--mute)}nav a:hover{color:var(--yel)}}
+.call{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;background:var(--yel);color:var(--yel-ink);font:700 1rem var(--f-b);text-decoration:none;border-radius:3px;white-space:nowrap;transition:transform .2s var(--ease),background .2s}
+.call:hover{background:#fff;transform:translateY(-2px)}
+
+/* hero */
+.hero{padding-top:44px;padding-bottom:72px}
+.hero-g{display:grid;gap:44px}
+@media(min-width:960px){.hero-g{grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}}
+h1{font-size:clamp(2.2rem,8.6vw,4.3rem);margin:18px 0 22px;text-wrap:balance}
+h1 em{font-style:normal;color:var(--yel)}
+.lead{font-size:var(--s1);color:#D4D8D6;max-width:44ch;margin:0 0 30px}
+.cta{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.cta .call{font-size:1.5rem;min-height:68px;padding:0 28px;font-family:var(--f-d);font-weight:500}
+.cta .call small{font:400 .78rem var(--f-b);letter-spacing:.1em;text-transform:uppercase;display:block;opacity:.8}
+.cta a.t{display:inline-flex;align-items:center;min-height:44px;color:var(--tx);font-weight:600;text-underline-offset:5px}
+.cta a.t:hover{color:var(--yel)}
+.proof{display:flex;flex-wrap:wrap;gap:8px 20px;margin:34px 0 0;padding:0;list-style:none;color:var(--mute);font-size:.9rem}
+.proof li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--yel);margin-right:8px;transform:translateY(-1px)}
+.unit{margin:0}
+.unit svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.45))}
+.unit figcaption{margin-top:14px;font-size:.9rem;color:var(--mute);display:flex;gap:10px;align-items:flex-start}
+.unit figcaption b{color:var(--red)}
+.led{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+/* sections */
+section{padding:84px 0}
+.sec-h{max-width:760px}
+.sec-h h2{font-size:clamp(2.2rem,6vw,3.9rem);margin:16px 0 14px;text-wrap:balance}
+.sec-h p{margin:0;color:#D0D5D4;font-size:1.08rem;max-width:56ch}
+
+/* breaker board */
+.board{position:relative;margin-top:40px;display:grid;gap:22px}
+@media(min-width:980px){.board{grid-template-columns:1.3fr 1fr;align-items:start}}
+.sr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+fieldset.breakers{margin:0;padding:16px;background:var(--panel);border:2px solid var(--line);border-radius:8px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;position:relative;min-width:0}
+fieldset.breakers legend{position:absolute;left:-999px}
+@media(min-width:620px){fieldset.breakers{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:980px){fieldset.breakers{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1180px){fieldset.breakers{grid-template-columns:repeat(4,1fr)}}
+label.brk{display:grid;grid-template-columns:32px 1fr;gap:10px;align-items:center;min-height:92px;padding:10px;background:var(--panel-2);border:1.5px solid var(--line);border-radius:4px;cursor:pointer;transition:border-color .2s,background .2s}
+label.brk:hover{border-color:var(--mute)}
+.slot{width:32px;height:62px;background:#0A0C0E;border-radius:4px;position:relative;box-shadow:inset 0 0 0 2px #2C333A}
+.lever{position:absolute;left:4px;right:4px;top:4px;height:27px;background:linear-gradient(#F0F0EA,#C9CBC4);border-radius:2px;transition:transform .28s var(--ease);box-shadow:0 2px 0 #7B8085}
+.led8{position:absolute;right:-5px;top:-5px;width:9px;height:9px;border-radius:50%;background:#46505A}
+.tp{display:block;background:var(--tape);color:var(--tape-ink);padding:6px 7px 5px;border-radius:2px;font:500 .78rem/1.15 var(--f-d);letter-spacing:.02em}
+.tp b{display:block;font:400 .66rem var(--f-d);letter-spacing:.14em;opacity:.7;margin-bottom:2px}
+#c1:checked~fieldset [for=c1],#c2:checked~fieldset [for=c2],#c3:checked~fieldset [for=c3],#c4:checked~fieldset [for=c4],#c5:checked~fieldset [for=c5],#c6:checked~fieldset [for=c6],#c7:checked~fieldset [for=c7],#c8:checked~fieldset [for=c8]{border-color:var(--yel);background:#2A2A1C}
+#c1:checked~fieldset [for=c1] .lever,#c2:checked~fieldset [for=c2] .lever,#c3:checked~fieldset [for=c3] .lever,#c4:checked~fieldset [for=c4] .lever,#c5:checked~fieldset [for=c5] .lever,#c6:checked~fieldset [for=c6] .lever,#c7:checked~fieldset [for=c7] .lever,#c8:checked~fieldset [for=c8] .lever{transform:translateY(27px)}
+#c1:checked~fieldset [for=c1] .led8,#c2:checked~fieldset [for=c2] .led8,#c3:checked~fieldset [for=c3] .led8,#c4:checked~fieldset [for=c4] .led8,#c5:checked~fieldset [for=c5] .led8,#c6:checked~fieldset [for=c6] .led8,#c7:checked~fieldset [for=c7] .led8,#c8:checked~fieldset [for=c8] .led8{background:var(--yel);box-shadow:0 0 8px var(--yel)}
+#c1:focus-visible~fieldset [for=c1],#c2:focus-visible~fieldset [for=c2],#c3:focus-visible~fieldset [for=c3],#c4:focus-visible~fieldset [for=c4],#c5:focus-visible~fieldset [for=c5],#c6:focus-visible~fieldset [for=c6],#c7:focus-visible~fieldset [for=c7],#c8:focus-visible~fieldset [for=c8]{outline:3px solid #fff;outline-offset:3px}
+#c1:checked~.reads #r1,#c2:checked~.reads #r2,#c3:checked~.reads #r3,#c4:checked~.reads #r4,#c5:checked~.reads #r5,#c6:checked~.reads #r6,#c7:checked~.reads #r7,#c8:checked~.reads #r8{display:block}
+
+.reads article{display:none;background:var(--tape);color:var(--tape-ink);border-radius:6px;padding:26px 24px 24px;animation:in .35s var(--ease)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.reads .k{font:500 .78rem var(--f-d);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px;opacity:.75}
+.reads h3{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px}
+.reads p{margin:0 0 16px;max-width:46ch}
+.reads .price{display:flex;align-items:baseline;gap:10px;border-top:2px solid var(--tape-ink);border-bottom:2px solid var(--tape-ink);padding:12px 0;margin:0 0 16px}
+.reads .price{flex-wrap:wrap}.reads .price b{font:500 2.2rem/1 var(--f-d);white-space:nowrap}
+.reads .price span{font-size:.9rem}
+.reads ul{margin:0 0 18px;padding:0;list-style:none;display:grid;gap:6px;font-size:.95rem}
+.reads li{padding-left:22px;position:relative}
+.reads li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:5px;border-left:2.5px solid var(--tape-ink);border-bottom:2.5px solid var(--tape-ink);transform:rotate(-45deg) translateY(-3px)}
+.reads a.call{background:var(--tape-ink);color:var(--yel)}
+.reads a.call:hover{background:#000;color:#fff}
+@media(min-width:980px){.board{grid-template-rows:auto 1fr}.hint{align-self:start}.reads{grid-column:2;grid-row:1/3}.board fieldset.breakers{grid-column:1;grid-row:1}.hint{grid-column:1;grid-row:2}}
+.hint{margin:0;font-size:.9rem;color:var(--mute)}
+
+/* warning */
+.warn{background:var(--panel);border-top:12px solid transparent;border-image:repeating-linear-gradient(-45deg,var(--yel) 0 16px,#14171A 16px 32px) 12;}
+.signs{margin:36px 0 0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
+.signs li{padding:18px 0 18px 54px;border-bottom:1px solid var(--line);position:relative;font-size:1.05rem}
+.signs li::before{content:"";position:absolute;left:4px;top:20px;width:28px;height:24px;background:var(--red);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.signs li::after{content:"!";position:absolute;left:4px;width:28px;top:26px;text-align:center;font:700 .85rem var(--f-d);color:var(--bg)}
+.signs small{display:block;color:var(--mute);font-size:.9rem;margin-top:2px}
+@media(min-width:860px){.signs{grid-template-columns:1fr 1fr;column-gap:56px}}
+.first{margin-top:32px;padding:20px 22px;border:2px solid var(--red);border-radius:4px;max-width:720px}
+.first b{color:var(--red)}
+
+/* paperwork */
+.paper-g{display:grid;gap:44px;margin-top:40px}
+@media(min-width:960px){.paper-g{grid-template-columns:1fr 1.05fr;gap:72px;align-items:start}}
+.run{list-style:none;margin:0;padding:0;position:relative}
+.run::before{content:"";position:absolute;left:15px;top:12px;bottom:12px;width:3px;background:repeating-linear-gradient(var(--yel) 0 8px,transparent 8px 14px)}
+.run li{position:relative;padding:0 0 30px 56px}
+.run li:last-child{padding-bottom:0}
+.run li::before{content:attr(data-n);position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;background:var(--bg);border:2px solid var(--yel);color:var(--yel);font:500 .9rem var(--f-d);border-radius:50%}
+.run h3{font-size:1.45rem;margin-bottom:4px}
+.run p{margin:0;color:#CBD1D0;max-width:44ch}
+.cert{background:var(--tape);color:var(--tape-ink);border-radius:4px;padding:22px 20px;font-size:.92rem}
+.cert .tape{background:var(--tape-ink);color:var(--tape)}
+.cert h3{font-size:1.6rem;margin:12px 0 4px}
+.cert table{width:100%;border-collapse:collapse;margin-top:12px}
+.cert caption{position:absolute;left:-999px}
+.cert th{font:500 .7rem var(--f-d);letter-spacing:.12em;text-transform:uppercase;text-align:left;padding:8px 6px 8px 0;border-bottom:2px solid var(--tape-ink)}
+.cert td{padding:11px 6px 11px 0;border-bottom:1px solid rgba(22,25,28,.3);vertical-align:top}
+.cert td:last-child,.cert th:last-child{text-align:right;padding-right:0;font:500 1rem var(--f-d);white-space:nowrap}
+.cert td small{display:block;opacity:.7;font-size:.78rem}
+.cert .ok{display:inline-block;margin-left:6px;font:700 .7rem var(--f-b);background:var(--tape-ink);color:var(--yel);padding:2px 6px;border-radius:2px;letter-spacing:.06em}
+.cert .foot{margin:14px 0 0;font-size:.78rem;opacity:.75}
+
+/* contact */
+.talk{display:grid;gap:36px}
+@media(min-width:960px){.talk{grid-template-columns:1.2fr 1fr;gap:72px}}
+.wa{display:block;border:2px solid var(--yel);border-radius:6px;padding:24px 24px 22px;text-decoration:none;max-width:560px;transition:background .2s}
+.wa:hover{background:#2A2A1C}
+.wa span.tape{margin:0 0 14px;color:var(--tape-ink);display:inline-block}
+.wa b{display:block;font:500 clamp(1.7rem,5vw,2.4rem)/1.05 var(--f-d)}
+.wa span{display:block;margin-top:10px;color:#D0D5D4}
+.spec{display:grid;grid-template-columns:auto 1fr;margin:0;border-top:1px solid var(--line)}
+.spec dt,.spec dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.spec dt{color:var(--mute);padding-right:22px;font-size:.9rem}
+.spec dd{text-align:right;font-weight:600}
+.towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:18px 0 0}
+
+/* faq */
+.faq{max-width:840px;margin-top:32px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;font:500 1.15rem var(--f-d);padding:10px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:34px;height:20px;border-radius:12px;background:#0A0C0E;box-shadow:inset 0 0 0 2px var(--line);background-image:radial-gradient(circle at 10px 10px,#C9CBC4 7px,transparent 8px);transition:background-position .25s var(--ease)}
+details[open] summary::after{background-image:radial-gradient(circle at 24px 10px,var(--yel) 7px,transparent 8px)}
+details p{margin:0 0 20px;color:#CBD1D0;max-width:62ch}
+
+footer{border-top:1px solid var(--line);padding:52px 0 30px;background:#0E1114}
+footer .big{font:500 clamp(2.2rem,8vw,4.6rem)/1 var(--f-d);color:var(--yel);text-decoration:none;display:inline-block;padding:6px 0}
+footer .cols{display:grid;gap:22px;margin-top:26px;color:var(--mute);font-size:.92rem}
+@media(min-width:760px){footer .cols{grid-template-columns:repeat(3,1fr)}}
+footer .cols b{color:var(--tx)}
+footer .samp{margin:36px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:.8rem;color:#98A1A5}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="licbar" aria-label="Licence and phone"><div class="wrap"><span class="mute">Licensed electrical contractor. Licence number printed on every quote.</span><a href="tel:+15550184417">(555) 018-4417</a></div></aside>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" rx="5" fill="none" stroke="#FFD21F" stroke-width="3"/><path d="M9 17h5l3-6 4 12 3-6h2" fill="none" stroke="#FFD21F" stroke-width="3" stroke-linejoin="round"/></svg>Ohmstead Electric</a>
+  <nav aria-label="Sections"><a href="#board">Jobs and prices</a><a href="#now">Call now if</a><a href="#paperwork">Paperwork</a><a href="#faq">Questions</a></nav>
+  <a class="call" href="tel:+15550184417">Call us</a>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap hero-g">
+  <div>
+    <span class="tape">Domestic electricians / 6 on the tools</span>
+    <h1>Breaker keeps tripping? <em>We find out why</em> before we reset it.</h1>
+    <p class="lead">Fault finding, consumer unit upgrades, EV chargers and rewires for homes in Oakridge and the villages around it. Every job is tested, and you get the certificate.</p>
+    <div class="cta">
+      <a class="call" href="tel:+15550184417"><span><small>Call or text, 7:30 to 17:30</small>(555) 018-4417</span></a>
+      <a class="t" href="#board">See what jobs cost</a>
+    </div>
+    <ul class="proof"><li>Fixed price in writing</li><li>Tested, then certified</li><li>Dust sheets and tidy-up included</li></ul>
+  </div>
+  <figure class="unit">
+    <svg viewBox="0 0 560 400" role="img" aria-labelledby="ut ud">
+<title id="ut">A domestic consumer unit with one tripped breaker</title>
+<desc id="ud">A fuse board with a red main switch, nine circuit breakers with printed labels, and the kitchen breaker tripped halfway with a red light pulsing.</desc>
+<rect x="6" y="6" width="548" height="388" rx="14" fill="#262C32" stroke="#3A424A" stroke-width="3"/>
+<rect x="18" y="18" width="524" height="364" rx="8" fill="#1B2025" stroke="#3A424A"/>
+<rect x="22" y="22" width="516" height="34" fill="#EDE6D0"/>
+<text x="34" y="45" font-family="Tektur,sans-serif" font-size="16" font-weight="500" fill="#16191C" letter-spacing="2">CONSUMER UNIT / 10 WAY / RCBO</text>
+<rect x="20" y="198" width="520" height="12" fill="#0E1114"/><rect x="20" y="360" width="520" height="12" fill="#0E1114"/>
+<g transform="translate(34 66)"><rect width="104" height="118" rx="5" fill="#E9E9E3" stroke="#8C9096" stroke-width="2"/><rect x="26" y="12" width="52" height="64" rx="4" fill="#101214"/><rect x="31" y="17" width="42" height="28" rx="2" fill="#B3261E"/><text x="52" y="94" text-anchor="middle" font-family="Tektur,sans-serif" font-size="13" fill="#1A1D20">100A</text><rect x="4" y="96" width="96" height="17" fill="#EDE6D0"/><text x="52" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C">MAIN SWITCH</text></g><g transform="translate(146 66)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B6</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">LIGHTS</text></g><g transform="translate(232 66)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B32</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">SOCKETS</text></g><g transform="translate(318 66)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="29" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B32</text><circle class="led" cx="66" cy="12" r="5" fill="#FF6A5C"/><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">KITCHEN</text></g><g transform="translate(404 66)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B40</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">COOKER</text></g><g transform="translate(34 226)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B40</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">SHOWER</text></g><g transform="translate(120 226)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B32</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">UPSTAIRS</text></g><g transform="translate(206 226)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B16</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">BOILER</text></g><g transform="translate(292 226)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="16" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B20</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">GARAGE</text></g><g transform="translate(378 226)"><rect width="78" height="118" rx="5" fill="#D9DAD3" stroke="#8C9096" stroke-width="2"/><rect x="22.0" y="12" width="34" height="58" rx="4" fill="#101214"/><rect x="26.0" y="42" width="26" height="24" rx="2" fill="#3B4249"/><text x="39.0" y="88" text-anchor="middle" font-family="Tektur,sans-serif" font-size="14" fill="#1A1D20">B16</text><rect x="4" y="96" width="70" height="17" fill="#EDE6D0"/><text x="39.0" y="109" text-anchor="middle" font-family="Tektur,sans-serif" font-size="11.5" font-weight="500" fill="#16191C" letter-spacing=".4">SPARE</text></g>
+<circle cx="526" cy="40" r="3" fill="#8C9096"/><circle cx="34" cy="40" r="0"/>
+</svg>
+    <figcaption><b>Tripped:</b> the kitchen circuit. A breaker that drops out is doing its job. Resetting it again and again is how a small fault becomes a fire.</figcaption>
+  </figure>
+</div></section>
+
+<section id="board"><div class="wrap">
+  <div class="sec-h"><span class="tape">Jobs and prices</span><h2>Pick a breaker. Read the job.</h2><p>Every circuit on the board is something we do every week. Isolate one to see what it covers, how long it takes and what it starts at.</p></div>
+  <div class="board">
+    <input class="sr" type="radio" name="c" id="c1"><input class="sr" type="radio" name="c" id="c2"><input class="sr" type="radio" name="c" id="c3" checked><input class="sr" type="radio" name="c" id="c4"><input class="sr" type="radio" name="c" id="c5"><input class="sr" type="radio" name="c" id="c6"><input class="sr" type="radio" name="c" id="c7"><input class="sr" type="radio" name="c" id="c8">
+    <fieldset class="breakers"><legend>Choose a job. Eight circuits.</legend><label class="brk" for="c1"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C1</b>Fault finding</span></label><label class="brk" for="c2"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C2</b>Consumer unit</span></label><label class="brk" for="c3"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C3</b>EV charger</span></label><label class="brk" for="c4"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C4</b>Rewire</span></label><label class="brk" for="c5"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C5</b>Sockets and lights</span></label><label class="brk" for="c6"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C6</b>Smoke alarms</span></label><label class="brk" for="c7"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C7</b>Outdoor power</span></label><label class="brk" for="c8"><span class="slot" aria-hidden="true"><span class="lever"></span><span class="led8"></span></span><span class="tp"><b>C8</b>Safety report</span></label></fieldset>
+    <p class="hint">Prices are examples for a typical house with normal access. The number you get in writing is the number you pay.</p>
+    <div class="reads" aria-live="polite"><article id="r1"><p class="k">Circuit 01 / isolated for work</p><h3>Fault finding</h3><p>Breakers tripping, dead sockets, flickering lights, a burning smell. We test circuit by circuit until we know exactly where it is, and tell you before we fix anything.</p><div class="price"><b>from $120</b><span>diagnosis visit. About 1.5 hrs on site.</span></div><ul><li>Insulation and earth tests on the affected circuits</li><li>Written finding and a fixed price to repair</li><li>Diagnosis fee comes off the repair if you go ahead</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r2"><p class="k">Circuit 02 / isolated for work</p><h3>Consumer unit upgrade</h3><p>Old rewirable fuses or a board without RCD protection? We replace the whole unit with a modern one with surge protection, and label every circuit properly.</p><div class="price"><b>from $1,850</b><span>10-way unit, fitted. One day on site.</span></div><ul><li>New unit with RCD / RCBO protection</li><li>Every circuit tested and labelled</li><li>Certificate for insurers and for sale</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r3"><p class="k">Circuit 03 / isolated for work</p><h3>EV charger install</h3><p>A 7 kW home charger fitted to your drive or garage wall, on its own circuit, with load balancing where your supply needs it.</p><div class="price"><b>from $890</b><span>charger fitted, standard run. Half to one day on site.</span></div><ul><li>Up to 10 m of cable run, then priced per metre</li><li>Earth and RCD checks for outdoor use</li><li>Notification handled for you</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r4"><p class="k">Circuit 04 / isolated for work</p><h3>Whole-house rewire</h3><p>New cabling, new sockets, new lights, new board. Done room by room so you can stay in the house, with floors and walls made good where we've opened them.</p><div class="price"><b>from $5,800</b><span>typical 3-bed house. 5 to 8 days on site.</span></div><ul><li>Survey and written quote first</li><li>Floorboards and chasing made good</li><li>Full certificate at handover</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r5"><p class="k">Circuit 05 / isolated for work</p><h3>Sockets, lights and dimmers</h3><p>Extra double sockets where you need them, new lighting circuits, downlights, dimmers and outdoor-rated fittings.</p><div class="price"><b>from $85</b><span>per extra socket, existing circuit. 1 to 3 hrs on site.</span></div><ul><li>Fitted flush or surface</li><li>Cable hidden wherever the wall allows</li><li>Old fittings taken away</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r6"><p class="k">Circuit 06 / isolated for work</p><h3>Alarms, interlinked</h3><p>Mains-powered smoke and heat alarms wired so that when one sounds they all do, with battery backup and a carbon monoxide unit where there is a flame appliance.</p><div class="price"><b>from $65</b><span>per alarm, fitted. Half a day on site.</span></div><ul><li>Placed to current guidance</li><li>Tested with smoke before we leave</li><li>Photo record of locations</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r7"><p class="k">Circuit 07 / isolated for work</p><h3>Garden and outdoor power</h3><p>Armoured cable to a shed, garage, hot tub or garden lights, with its own RCD and weatherproof fittings.</p><div class="price"><b>from $340</b><span>outbuilding supply, short run. Half to one day on site.</span></div><ul><li>Trench depth and cable route agreed first</li><li>Weatherproof, IP-rated parts only</li><li>Tested before backfilling</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article><article id="r8"><p class="k">Circuit 08 / isolated for work</p><h3>Electrical safety report</h3><p>A full inspection of your installation, graded and written up. Needed by most landlords and often asked for when you sell.</p><div class="price"><b>from $190</b><span>2-bed home. 2 to 3 hrs on site.</span></div><ul><li>Every circuit and the board inspected</li><li>Coded findings: urgent, improve, note</li><li>Report within two working days</li></ul><a class="call" href="tel:+15550184417">Ask about this job</a></article></div>
+  </div>
+</div></section>
+
+<section class="warn" id="now"><div class="wrap">
+  <div class="sec-h"><span class="tape">Don't wait on these</span><h2>Switch off and call us now if you notice any of this</h2></div>
+  <ul class="signs">
+    <li>A burning or fishy smell near a socket or the board<small>Plastic overheating smells sharp and fishy.</small></li>
+    <li>Scorch marks, or a faceplate that's warm or brown<small>Heat at a connection is a loose terminal until proven otherwise.</small></li>
+    <li>Buzzing or crackling from the consumer unit<small>Healthy boards are silent.</small></li>
+    <li>A breaker that trips again as soon as you reset it<small>It is telling you there is a real fault on that circuit.</small></li>
+    <li>A tingle from a tap, a switch or an appliance<small>That's current going where it shouldn't. Stop using it.</small></li>
+    <li>Lights that dim hard when the kettle or oven comes on<small>Often a poor neutral connection somewhere. Not urgent, not normal.</small></li>
+  </ul>
+  <p class="first"><b>First step, every time:</b> switch off at the main switch, the big one at the left end of the board, and leave it off. Don't keep resetting a breaker that drops out again. Then ring us.</p><p><a class="call" href="tel:+15550184417">Call (555) 018-4417</a></p>
+</div></section>
+
+<section id="paperwork"><div class="wrap">
+  <div class="sec-h"><span class="tape">How a job runs</span><h2>We test it, then we show you the numbers</h2></div>
+  <div class="paper-g">
+    <ol class="run">
+      <li data-n="1"><h3>Look and measure</h3><p>We visit, trace the circuits and test what's there. You get a plain list of what's safe, what needs doing and what can wait.</p></li>
+      <li data-n="2"><h3>Fixed price in writing</h3><p>Materials, labour, tidying up and the certificate, in one number. It changes only if you ask us to add something.</p></li>
+      <li data-n="3"><h3>Isolate, install, label</h3><p>We switch off only the circuit we're working on where we can, and put dust sheets down before we open anything.</p></li>
+      <li data-n="4"><h3>Test and certify</h3><p>Every new circuit is tested before it's switched on. You get the readings on a certificate, and a copy goes in your email the same day.</p></li>
+    </ol>
+    <div class="cert">
+      <span class="tape">Example readings</span>
+      <h3>What the paperwork looks like</h3>
+      <table>
+        <caption>Example test readings for one new circuit</caption>
+        <thead><tr><th scope="col">Test</th><th scope="col">Reading</th></tr></thead>
+        <tbody>
+          <tr><td>Insulation resistance<small>Limit: at least 1 M&Omega;</small></td><td>&gt;200 M&Omega;<span class="ok">PASS</span></td></tr>
+          <tr><td>Earth fault loop impedance<small>Limit for a 32 A type B: 1.37 &Omega;</small></td><td>0.31 &Omega;<span class="ok">PASS</span></td></tr>
+          <tr><td>RCD trip time at 5x rated current<small>Limit: 40 ms</small></td><td>17 ms<span class="ok">PASS</span></td></tr>
+          <tr><td>Protective bonding continuity<small>Limit: 0.05 &Omega;</small></td><td>0.02 &Omega;<span class="ok">PASS</span></td></tr>
+          <tr><td>Polarity at every outlet<small>Live, neutral, earth correct</small></td><td>Correct<span class="ok">PASS</span></td></tr>
+        </tbody>
+      </table>
+      <p class="foot">Illustration only. Your certificate carries your address, your circuits and your engineer's signature.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="talk" class="warn" style="border-image:none;border-top:1px solid var(--line)"><div class="wrap talk">
+  <div>
+    <div class="sec-h"><span class="tape">Quote without the visit</span><h2>Send us a photo of your fuse board</h2><p>Open the cover if it hinges, take one clear picture, and tell us what you want done. Most quotes for boards, chargers and extra sockets come back the same day.</p></div>
+    <p style="margin-top:28px"><a class="wa" href="https://wa.me/15550184417"><span class="tape">WhatsApp</span><b>(555) 018-4417</b><span>Photo, a line about the job, your postcode. That's all we need.</span></a></p>
+  </div>
+  <div>
+    <dl class="spec">
+      <dt>Mon to Fri</dt><dd>7:30 to 17:30</dd>
+      <dt>Saturday</dt><dd>Emergencies only</dd>
+      <dt>No power or danger</dt><dd>Any hour, any day</dd>
+      <dt>Insurance</dt><dd>$5M liability</dd>
+    </dl>
+    <ul class="towns"><li class="tape">Oakridge</li><li class="tape">Wexley</li><li class="tape">Marsh End</li><li class="tape">Thornby</li><li class="tape">Calder Bridge</li><li class="tape">Linfield</li></ul>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-h"><span class="tape">Questions we get</span><h2>Before you book</h2></div>
+  <div class="faq">
+    <details><summary>Why does my breaker keep tripping?</summary><p>An overloaded circuit, a faulty appliance, or damaged cable or water in a fitting. The test is simple: we unplug everything on that circuit and measure it. Please don't keep resetting it, or replace it with a bigger breaker.</p></details>
+    <details><summary>Do I really need a certificate?</summary><p>Yes for new circuits, a new board or a charger. Insurers, buyers and your charger installer's warranty all ask for it. You get it, with the test readings, on every job that needs one.</p></details>
+    <details><summary>Can my old fuse box take an EV charger?</summary><p>Often not without a new board. We check your supply and the board on the survey, then quote the charger and any board work as one price, so there are no surprises.</p></details>
+    <details><summary>Will you leave the house without power?</summary><p>For a rewire we work room by room and switch circuits back on each evening where we can. For a board change the power is off for about half a day, and we tell you the hours in advance.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <a class="big" href="tel:+15550184417">(555) 018-4417</a>
+  <div class="cols">
+    <div><b>Ohmstead Electric</b><br>Unit 4, Foundry Yard, Oakridge</div>
+    <div><b>Hours</b><br>Mon to Fri 7:30 to 17:30<br>Danger and no-power calls: any hour</div>
+    <div><b>Also</b><br>Fault finding, boards, EV chargers, rewires, alarms, safety reports</div>
+  </div>
+  <p class="samp">Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</p>
+</div></footer>
+</body>
+</html>

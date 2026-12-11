@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fieldcote Painters &amp; Decorators | Interior and exterior painting</title>
+<meta name="description" content="Fieldcote Painters &amp; Decorators: careful interior and exterior painting, proper preparation, a free colour visit and a clean house at the end of every day.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#E3D9C6">
+<style>
+@font-face{font-family:"Young Serif";src:url(fonts/YoungSerif-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/WorkSans-Regular.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/WorkSans-Bold.ttf) format("truetype");font-weight:600 700;font-display:swap}
+:root{
+  --page:#F7F3EB; --card:#FFFDF8; --ink:#25211C; --ink2:#4E463D; --rule:#D8CFBF;
+  --putty:#E3D9C6; --larder:#3F5E4B; --brick:#A9472F; --inkwell:#1F2B38; --ochre:#D4A537; --clay:#E4B7A4;
+  --wall:var(--putty); --on:var(--ink);
+  --f-d:"Young Serif",Georgia,serif; --f-b:"Work Sans",system-ui,sans-serif;
+  /* 1.25 scale */
+  --s-1:.8rem; --s0:1rem; --s1:1.25rem; --s2:1.56rem; --s3:1.95rem; --s4:2.44rem; --s5:3.05rem;
+  --gut:clamp(20px,5vw,72px); --ease:cubic-bezier(.3,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:400 var(--s0)/1.65 var(--f-b);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--inkwell);outline-offset:3px}
+.hero :focus-visible,.hero.dark :focus-visible{outline-color:currentColor}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:12px 16px;z-index:99}
+.skip:focus{left:8px}
+.wrap{max-width:1300px;margin:0 auto;padding:0 var(--gut)}
+h1,h2,h3{font-family:var(--f-d);font-weight:400;line-height:1.04;margin:0;letter-spacing:-.015em}
+.cap{font-size:var(--s-1);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+
+/* hero wall */
+.hero{background:var(--wall);color:var(--on);position:relative;overflow:hidden;isolation:isolate}
+.roll{position:absolute;inset:0;z-index:-1;pointer-events:none}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.brand{font-family:var(--f-d);font-size:1.5rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.brand i{width:20px;height:28px;border:2px solid currentColor;border-radius:2px;position:relative;display:inline-block}
+.brand i::after{content:"";position:absolute;left:3px;right:3px;top:3px;height:13px;background:currentColor}
+nav{display:none}
+@media(min-width:880px){nav{display:flex}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:.95rem;font-weight:600}nav a:hover{text-decoration:underline;text-underline-offset:6px}}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;font-weight:700;text-decoration:none;font-size:.95rem;white-space:nowrap;transition:background .25s var(--ease),color .25s var(--ease)}
+.pill:hover{background:var(--on);color:var(--wall)}
+.hero-g{display:grid;gap:36px;padding-top:36px;padding-bottom:64px}
+@media(min-width:940px){.hero-g{grid-template-columns:1.35fr 1fr;gap:72px;align-items:end;padding-top:70px;padding-bottom:80px}}
+h1{font-size:clamp(2.4rem,7.4vw,4.9rem);text-wrap:balance;margin:16px 0 24px}
+.hero .lead{font-size:var(--s1);max-width:46ch;margin:0 0 28px}
+.hero .row{display:flex;gap:18px 24px;flex-wrap:wrap;align-items:center}
+.phone{font-family:var(--f-d);font-size:1.6rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.phone:hover{text-decoration:underline;text-underline-offset:6px}
+.try{margin:0}
+.try legend,.try .cap{display:block;margin-bottom:12px}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.chip{appearance:none;border:0;padding:0;background:var(--card);color:var(--ink);cursor:pointer;text-align:left;font:inherit;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.2),0 10px 18px -12px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+.chip:hover{transform:translateY(-4px) rotate(-.6deg)}
+.chip .c{height:92px;display:block}
+@media(min-width:940px){.chip .c{height:120px}}
+.chip .n{display:block;padding:8px 10px 9px;font-size:.78rem;line-height:1.25}
+.chip .n b{display:block;font-size:.84rem}
+.chip[aria-pressed=true]{outline:3px solid var(--on);outline-offset:3px}
+
+.try p{font-size:.88rem;margin:14px 0 0;max-width:40ch}
+
+/* sections */
+section.s{padding:88px 0}
+.eyebrow{display:inline-block;margin-bottom:14px;color:var(--brick)}
+h2{font-size:clamp(2.1rem,5.6vw,3.9rem);text-wrap:balance;margin-bottom:16px}
+.lede{font-size:1.1rem;color:var(--ink2);max-width:54ch;margin:0}
+
+/* what we paint: chips as services */
+.svc{display:grid;gap:0;margin:40px 0 0;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.svc li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid var(--rule);align-items:start}
+.svc .sw{width:56px;height:72px;display:block;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.svc h3{font-size:1.5rem;margin-bottom:4px}
+.svc p{margin:0;color:var(--ink2);max-width:52ch}
+.svc .code{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--ink2);display:block;margin-bottom:4px}
+@media(min-width:900px){.svc{grid-template-columns:1fr 1fr;column-gap:64px}}
+
+/* layers */
+.lay-g{display:grid;gap:44px;margin-top:40px}
+@media(min-width:940px){.lay-g{grid-template-columns:1.05fr 1fr;gap:80px;align-items:center}}
+.layers{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;border:2px solid var(--ink);background:var(--card)}
+.layers li{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 18px;font-size:.92rem}
+.layers b{font-family:var(--f-d);font-weight:400;font-size:1.15rem}
+.layers span{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;text-align:right}
+.l5{height:64px;background:var(--putty);color:var(--ink)}
+.l4{height:56px;background:#D9CDB6;color:var(--ink);border-top:2px dashed rgba(37,33,28,.35)}
+.l3{height:68px;background:#F4F1EA;color:var(--ink);border-top:2px dashed rgba(37,33,28,.35)}
+.l2{height:60px;background:#EBE7DE radial-gradient(circle,#C9C1B0 1.5px,transparent 2px) 0 0/10px 10px;color:var(--ink);border-top:2px dashed rgba(37,33,28,.35)}
+.l1{height:96px;background:repeating-linear-gradient(135deg,#8D8576 0 6px,#7A7366 6px 12px);color:#fff;border-top:2px solid var(--ink)}
+.l1 b,.l1 span{text-shadow:0 1px 0 rgba(0,0,0,.5)}
+.lay-n{margin:14px 0 0;font-size:.86rem;color:var(--ink2)}
+.lay-t p{margin:0 0 16px;color:var(--ink2);max-width:50ch}
+.lay-t p b{color:var(--ink)}
+
+/* estimate */
+.est{background:var(--ink);color:var(--page)}
+.est .eyebrow{color:var(--ochre)}
+.est .lede{color:#D9D2C4}
+.est-g{display:grid;gap:44px;margin-top:40px}
+@media(min-width:940px){.est-g{grid-template-columns:1.2fr 1fr;gap:80px}}
+.price{margin:0;padding:0;list-style:none}
+.price li{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px solid rgba(247,243,235,.25)}
+.price li .d{flex:1;min-width:0}
+.price li .d b{display:block;font-weight:600;font-size:1.05rem}
+.price li .d small{color:#C9C1B2;font-size:.86rem}
+.price li .p{font-family:var(--f-d);font-size:1.6rem;white-space:nowrap}
+.price li .p small{font-family:var(--f-b);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;display:block;text-align:right;color:#C9C1B2}
+.incl{margin:0;padding:26px 24px;background:var(--putty);color:var(--ink)}
+.incl h3{font-size:1.6rem;margin-bottom:14px}
+.incl ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.incl li{padding-left:30px;position:relative}
+.incl li::before{content:"";position:absolute;left:0;top:.35em;width:16px;height:16px;border:2px solid var(--ink);border-radius:2px}
+.incl li::after{content:"";position:absolute;left:4px;top:.5em;width:8px;height:4px;border-left:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(-45deg)}
+.fine{margin:22px 0 0;font-size:.86rem;color:#C9C1B2;max-width:60ch}
+
+/* colour visit + form */
+.visit-g{display:grid;gap:44px}
+@media(min-width:940px){.visit-g{grid-template-columns:1fr 1fr;gap:80px}}
+.boards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0 0}
+.boards div{aspect-ratio:3/4;display:flex;align-items:flex-end;padding:8px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+form{display:grid;gap:16px;margin-top:28px;max-width:520px}
+label{display:block;font-size:.84rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:0;padding:10px 12px}
+textarea{min-height:96px}
+button.go{justify-self:start;min-height:52px;padding:0 26px;background:var(--ink);color:var(--page);font:700 1rem var(--f-b);border:2px solid var(--ink);cursor:pointer;transition:background .25s,color .25s}
+button.go:hover{background:var(--brick);border-color:var(--brick)}
+#sent{margin:0;font-size:.9rem;color:var(--ink2);min-height:1.4em}
+.spec{display:grid;grid-template-columns:auto 1fr;margin:30px 0 0;border-top:2px solid var(--ink)}
+.spec dt,.spec dd{margin:0;padding:12px 0;border-bottom:1px solid var(--rule)}
+.spec dt{padding-right:22px;color:var(--ink2);font-size:.9rem}
+.spec dd{text-align:right;font-weight:600}
+
+/* faq */
+.faq{max-width:820px;margin-top:30px}
+details{border-top:1px solid var(--ink)}
+details:last-child{border-bottom:1px solid var(--ink)}
+summary{list-style:none;cursor:pointer;min-height:60px;padding:10px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:var(--f-d);font-size:1.25rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:26px;height:26px;border-radius:50%;background:var(--chipc,var(--brick));transition:transform .3s var(--ease)}
+details[open] summary::after{transform:scale(.55)}
+details p{margin:0 0 20px;color:var(--ink2);max-width:60ch}
+
+footer{background:var(--inkwell);color:#F2EDE1;padding:60px 0 30px}
+footer .big{font-family:var(--f-d);font-size:clamp(2.2rem,7vw,4.6rem);line-height:1.05;margin:0 0 20px;text-wrap:balance}
+footer .big a{text-decoration:underline;text-underline-offset:8px;color:var(--ochre)}
+footer .cols{display:grid;gap:20px;font-size:.92rem;color:#CFD3D6;margin-top:24px}
+@media(min-width:760px){footer .cols{grid-template-columns:repeat(3,1fr)}}
+footer b{color:#fff}
+footer .samp{margin:36px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.25);font-size:.8rem;color:#B9C0C6}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero" id="hero">
+  <div class="roll" id="roll" aria-hidden="true"></div>
+  <header class="top"><div class="wrap">
+    <a class="brand" href="#hero"><i aria-hidden="true"></i>Fieldcote</a>
+    <nav aria-label="Sections"><a href="#work">What we paint</a><a href="#prep">Preparation</a><a href="#price">Prices</a><a href="#faq">Questions</a></nav>
+    <a class="pill" href="#book">Free colour visit</a>
+  </div></header>
+  <section class="wrap hero-g" id="top" aria-label="Introduction">
+    <div>
+      <span class="cap">Painters &amp; decorators / 22 years / 4 on the crew</span>
+      <h1>Most of a good paint job happens before the paint.</h1>
+      <p class="lead">Fieldcote paints rooms, trim, cabinets and house exteriors across Ashby, Delmere and the Hollins valley. We fill, sand and prime properly, cover everything we don't paint, and leave the house clean every evening.</p>
+      <div class="row"><a class="pill" href="#book">Book a free colour visit</a><a class="phone" href="tel:+15550173308">(555) 017-3308</a></div>
+    </div>
+    <div class="try">
+      <fieldset style="border:0;margin:0;padding:0;min-width:0">
+        <legend class="cap" style="padding:0;margin-bottom:12px">Try a colour on this wall</legend>
+        <div class="chips" id="chips">
+          <button class="chip" type="button" data-c="#E3D9C6" data-on="#25211C" aria-pressed="true"><span class="c" style="background:#E3D9C6"></span><span class="n"><b>Putty</b>FC 04</span></button>
+          <button class="chip" type="button" data-c="#3F5E4B" data-on="#F7F3EB" aria-pressed="false"><span class="c" style="background:#3F5E4B"></span><span class="n"><b>Larder Green</b>FC 27</span></button>
+          <button class="chip" type="button" data-c="#A9472F" data-on="#F7F3EB" aria-pressed="false"><span class="c" style="background:#A9472F"></span><span class="n"><b>Brick Dust</b>FC 15</span></button>
+          <button class="chip" type="button" data-c="#1F2B38" data-on="#F7F3EB" aria-pressed="false"><span class="c" style="background:#1F2B38"></span><span class="n"><b>Inkwell</b>FC 33</span></button>
+          <button class="chip" type="button" data-c="#D4A537" data-on="#25211C" aria-pressed="false"><span class="c" style="background:#D4A537"></span><span class="n"><b>Ochre</b>FC 19</span></button>
+          <button class="chip" type="button" data-c="#E4B7A4" data-on="#25211C" aria-pressed="false"><span class="c" style="background:#E4B7A4"></span><span class="n"><b>Blush Clay</b>FC 11</span></button>
+        </div>
+      </fieldset>
+      <p>Colours look different on a screen than on a wall. At the free visit we paint 60 by 40 cm sample boards and leave them with you for a few days.</p>
+    </div>
+  </section>
+</div>
+<main id="main">
+<section class="s" id="work"><div class="wrap">
+  <span class="cap eyebrow">What we paint</span>
+  <h2>Six kinds of job, one standard</h2>
+  <p class="lede">From a single bedroom to a whole house exterior. The same crew does the prep, the painting and the tidy-up, so nobody is learning your house for the first time.</p>
+  <ul class="svc">
+    <li><span class="sw" style="background:#E3D9C6" aria-hidden="true"></span><div><span class="code">FC 04 / Interior</span><h3>Rooms and ceilings</h3><p>Walls, ceilings and woodwork in a colour you've seen on your own wall first. Water-based, low-odour paint as standard.</p></div></li>
+    <li><span class="sw" style="background:#3F5E4B" aria-hidden="true"></span><div><span class="code">FC 27 / Interior</span><h3>Doors, trim and stairs</h3><p>Skirtings, door frames, banisters and panelling, sanded between coats for a finish that doesn't catch on a sleeve.</p></div></li>
+    <li><span class="sw" style="background:#A9472F" aria-hidden="true"></span><div><span class="code">FC 15 / Exterior</span><h3>House exteriors</h3><p>Wash, scrape, repair rot, prime bare wood, then two coats of masonry or exterior paint. We book it for dry weeks, not wet ones.</p></div></li>
+    <li><span class="sw" style="background:#1F2B38" aria-hidden="true"></span><div><span class="code">FC 33 / Cabinets</span><h3>Kitchen cabinets</h3><p>Doors off, degreased, keyed, primed and sprayed or brushed in a hard-wearing finish. A new look without a new kitchen.</p></div></li>
+    <li><span class="sw" style="background:#D4A537" aria-hidden="true"></span><div><span class="code">FC 19 / Feature</span><h3>Feature walls and colour</h3><p>A single strong wall, a colour-drenched room or a painted ceiling. This is where the sample boards earn their keep.</p></div></li>
+    <li><span class="sw" style="background:#E4B7A4" aria-hidden="true"></span><div><span class="code">FC 11 / Repair</span><h3>Wallpaper off, walls back</h3><p>Stripping old paper, lining and repairing the plaster beneath it, then painting. Slow work, and worth paying a crew to do.</p></div></li>
+  </ul>
+</div></section>
+
+<section class="s" id="prep" style="background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)"><div class="wrap">
+  <span class="cap eyebrow">Under the colour</span>
+  <h2>Anatomy of a finish</h2>
+  <div class="lay-g">
+    <div>
+      <ol class="layers" aria-label="Layers of a painted wall, top to bottom">
+        <li class="l5"><b>Top coat 2</b><span>Day 2</span></li>
+        <li class="l4"><b>Top coat 1</b><span>Day 2, light sand before</span></li>
+        <li class="l3"><b>Primer</b><span>Day 1, seals the filler</span></li>
+        <li class="l2"><b>Filler and sanding</b><span>Day 1</span></li>
+        <li class="l1"><b>Old wall</b><span>Cracks, nail holes, old paint</span></li>
+      </ol>
+      <p class="lay-n">Not to scale. A bedroom is usually two days; the filler and primer are most of the first one.</p>
+    </div>
+    <div class="lay-t">
+      <p>Paint is thin. It shows every crack, hole and flaking patch underneath it, in a raking light, forever. That's why we spend the first half of a job on the part you won't see.</p>
+      <p><b>Filler</b> goes into every hole and crack and is sanded flush. <b>Primer</b> stops the filler from drinking the paint and showing as dull patches. <b>Two top coats</b> give the colour its depth, with a light sand in between so the surface feels like a surface and not like orange peel.</p>
+      <p>Skip the primer and the repairs flash through. Skip the second coat and the colour you chose isn't the colour you get. We don't skip them, and the quote lists them so you can check.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s est" id="price"><div class="wrap">
+  <span class="cap eyebrow">Prices</span>
+  <h2>What a room costs, roughly</h2>
+  <p class="lede">Typical prices for a standard room with normal access. A written quote after the free visit is the number that counts.</p>
+  <div class="est-g">
+    <ul class="price">
+      <li><div class="d"><b>Bedroom, walls and ceiling</b><small>Up to 12 square metres, two coats</small></div><div class="p"><small>from</small>$420</div></li>
+      <li><div class="d"><b>Living room, walls and ceiling</b><small>Up to 25 square metres, two coats</small></div><div class="p"><small>from</small>$640</div></li>
+      <li><div class="d"><b>Hallway, stairs and landing</b><small>Walls and ceiling, two floors</small></div><div class="p"><small>from</small>$780</div></li>
+      <li><div class="d"><b>Doors, frames and skirting</b><small>Per room, sanded, primed, two coats</small></div><div class="p"><small>from</small>$260</div></li>
+      <li><div class="d"><b>Kitchen cabinets</b><small>Up to 20 doors and drawer fronts</small></div><div class="p"><small>from</small>$1,450</div></li>
+      <li><div class="d"><b>House exterior, 3 bed</b><small>Wash, repair, prime, two coats</small></div><div class="p"><small>from</small>$3,900</div></li>
+    </ul>
+    <div class="incl">
+      <h3>Every quote includes</h3>
+      <ul>
+        <li>Furniture moved, floors and fittings covered</li>
+        <li>Holes and cracks filled, sanded and primed</li>
+        <li>Two coats, with a light sand between</li>
+        <li>Paint, brushes, rollers and tape</li>
+        <li>Rooms vacuumed and wiped down every evening</li>
+        <li>A touch-up visit two weeks after we finish</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fine">Prices are examples for a sample business and vary with surface condition, height and colour change. Dark-to-light colour changes need an extra coat.</p>
+</div></section>
+
+<section class="s" id="book"><div class="wrap visit-g">
+  <div>
+    <span class="cap eyebrow">Free colour visit</span>
+    <h2>Pick your colour on your own wall</h2>
+    <p class="lede">We come to the house, look at the light and the rooms, and paint three sample boards in colours that suit them. You live with the boards for a few days. Then we quote.</p>
+    <div class="boards" aria-hidden="true">
+      <div style="background:#E3D9C6">Putty</div><div style="background:#3F5E4B;color:#F7F3EB">Larder Green</div><div style="background:#E4B7A4">Blush Clay</div>
+    </div>
+    <dl class="spec">
+      <dt>Mon to Fri</dt><dd>7:30 to 17:00</dd>
+      <dt>Saturday</dt><dd>Visits only</dd>
+      <dt>Where</dt><dd>Ashby, Delmere, Hollins valley</dd>
+      <dt>Insured</dt><dd>$2M public liability</dd>
+    </dl>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="n">Your name</label><input id="n" autocomplete="name"></div>
+    <div><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+    <div><label for="t">What needs painting</label><select id="t"><option>A room or two inside</option><option>Whole house inside</option><option>Outside of the house</option><option>Kitchen cabinets</option><option>Not sure yet</option></select></div>
+    <div><label for="w">Anything we should know</label><textarea id="w"></textarea></div>
+    <button class="go" type="submit">Ask for a visit</button>
+    <p id="sent" role="status"></p>
+  </form>
+</div></section>
+
+<section class="s" id="faq" style="background:var(--card);border-top:1px solid var(--rule)"><div class="wrap">
+  <span class="cap eyebrow">Questions we get</span>
+  <h2>Before we start</h2>
+  <div class="faq">
+    <details style="--chipc:#A9472F"><summary>How long does a room take?</summary><p>A bedroom is usually two days: filling and priming on the first, two coats on the second. Larger rooms and woodwork add a day. We tell you the dates before we begin.</p></details>
+    <details style="--chipc:#3F5E4B"><summary>Do you supply the paint?</summary><p>Yes, it's in the quote. We use good trade-grade paint, and you can name a brand if you have one in mind.</p></details>
+    <details style="--chipc:#D4A537"><summary>Will the house smell?</summary><p>We use water-based, low-odour paint inside as standard. Open a window and the smell is mostly gone by the next morning.</p></details>
+    <details style="--chipc:#1F2B38"><summary>Can I get a quote from photos?</summary><p>For a single room, yes, a ballpark. For anything bigger we like to see the walls: the free visit is how we find the cracks, the damp and the colour that suits the light.</p></details>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p class="big">Tell us the room. <a href="tel:+15550173308">(555) 017-3308</a></p>
+  <div class="cols">
+    <div><b>Fieldcote Painters &amp; Decorators</b><br>9 Tanner Row, Ashby</div>
+    <div><b>Hours</b><br>Mon to Fri 7:30 to 17:00<br>Saturday visits by appointment</div>
+    <div><b>Also</b><br>Colour advice, wallpaper removal, small repairs</div>
+  </div>
+  <p class="samp">Sample site by Rızgar Ozan. Your name, photos, hours and prices go here.</p>
+</div></footer>
+<script>
+(function(){
+  var hero=document.getElementById('hero'),roll=document.getElementById('roll'),chips=document.querySelectorAll('.chip');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function set(c,on){hero.style.setProperty('--wall',c);hero.style.setProperty('--on',on);hero.style.color=on;hero.style.background=c;document.querySelector('meta[name=theme-color]').content=c}
+  chips.forEach(function(b){b.addEventListener('click',function(){
+    if(b.getAttribute('aria-pressed')==='true')return;
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    var c=b.dataset.c,on=b.dataset.on;
+    if(reduce||!roll.animate){set(c,on);return}
+    roll.style.background=c;
+    var a=roll.animate([{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:650,easing:'cubic-bezier(.6,.05,.2,1)'});
+    setTimeout(function(){hero.style.color=on;hero.style.setProperty('--on',on)},300);
+    a.onfinish=function(){set(c,on);roll.style.background='transparent'};
+  })});
+  document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sent').textContent='This is a sample page, so nothing was sent. On your site this goes straight to your phone.'});
+})();
+</script>
+</body>
+</html>
